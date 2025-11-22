@@ -1,0 +1,14 @@
+.flex{
+    display: flex;
+}
+
+.invert {
+    filter: invert(1);
+}
+
+.playbuttons i.active {
+    color: #1db954 !important; /* Force green when active */
+    transform: scale(1.1);
+}
+
+

@@ -1,0 +1,1314 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    scrollbar-width: none;
+    /* hides scrollbar of body */
+}
+
+body {
+    background-color: black;
+    color: white;
+
+}
+
+.nav {
+    width: 99vw;
+    height: 50px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+
+}
+
+.nav_left {
+    /*for giving position to the logo*/
+    position: relative;
+    left: 12px;
+
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+
+
+
+
+}
+
+.logo i {
+    font-size: 36px;
+    cursor: pointer;
+    color: #1DB954;
+
+}
+
+.logo i:hover {
+    transform: scale(1.1);
+    /* hover effect */
+}
+
+.logo i:active {
+    transform: scale(0.95);
+    /* click effect */
+}
+
+.middle_nav {
+    gap: 10px;
+    align-items: center;
+    margin-left: 34px;
+
+}
+
+.home {
+    background-color: #1f1f1f;
+    color: rgb(164, 164, 164);
+    border-radius: 50px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.home img {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+
+
+}
+
+.home:hover {
+    background-color: #333333;
+    color: white;
+
+}
+
+.home:active {
+    transform: scale(0.95);
+    /* click effect */
+}
+
+
+
+.searchbar-wrap {
+    height: 50px;
+
+
+
+}
+
+.searchbar {
+    background-color: #1f1f1f;
+    border-radius: 50px;
+    width: calc(50vw - 100px);
+    /*searchbar responsiveness*/
+    max-width: 600px;
+    /*when width reaches to 1000px (maximum). searchbar stops increasing its width*/
+    transition: width 0.3s ease-in-out;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+
+
+.searchbar img {
+    width: 24px;
+    color: #b3b3b3;
+    position: absolute;
+    left: 10px;
+    /*10px from left in relative to the parent searchbar*/
+    cursor: pointer;
+
+}
+
+
+
+.searchbar input {
+    background-color: #1f1f1f;
+    border: none;
+    color: #ffffff;
+    width: 100%;
+    outline: none;
+    /* for removing outline of the input search bar*/
+    padding: 10px;
+    border-radius: 20px;
+    padding-left: 43px;
+    /* Space for the search icon. search text would shift to the right */
+    font-size: 14px;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+
+}
+
+.searchbar input::placeholder {
+    color: #dddddd;
+    /*changing the placeholder color*/
+
+}
+
+
+
+.nav_right {
+    align-items: center;
+    gap: 40px;
+    padding: 0px 10px;
+    height: 50px;
+
+
+}
+
+.premium-support-download {
+
+    display: flex;
+    gap: 15px;
+
+
+    margin-left: 20px;
+    /*for proper spacing btw search bar and this to avoid collapsing*/
+}
+
+.nav_right a {
+
+
+    text-decoration: none;
+    /* Remove underline in a tag */
+
+    font-weight: bold;
+    color: #b3b3b3;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.nav_right a:hover {
+    color: rgb(221, 219, 219);
+}
+
+.divider {
+    width: 1px;
+    height: 24px;
+    background-color: white;
+}
+
+.buttons {
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.signupbtn {
+    background: transparent;
+    border: none;
+    width: 67px;
+    cursor: pointer;
+    color: #dddddd;
+    letter-spacing: 1px;
+    font-weight: bold;
+
+}
+
+.loginbtn {
+    background-color: #ffffff;
+    color: rgb(31, 31, 31);
+    width: 100px;
+    height: 50px;
+    padding: 14px 10px;
+    border-radius: 40px;
+    letter-spacing: 1px;
+    font-weight: 900;
+    cursor: pointer;
+
+}
+
+.logoutbtn {
+    background: transparent;
+    border: none;
+    width: 67px;
+    cursor: pointer;
+    color: #dddddd;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.logoutbtn a:hover {
+    color: rgb(221, 219, 219);
+}
+
+.profileIcon {
+    border: none;
+    width: 40px;
+    /* Fixed size for circular button */
+    height: 40px;
+    border-radius: 50%;
+    /* Make it circular */
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    margin-left: 8px;
+    margin-right: 8px;
+    padding: 0;
+}
+
+.profileIcon img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    /* Ensure image is circular */
+    object-fit: cover;
+    /* Cover the button area */
+}
+
+.profileIcon img:hover {
+    transform: scale(1.1);
+    /* hover effect */
+}
+
+.profileIcon img:active {
+    transform: scale(0.95);
+    /* click effect */
+}
+
+.container {
+    padding: 0 8px 8px 8px;
+    gap: 8px;
+    height: 90vh;
+
+
+}
+
+.container-left {
+    width: 25vw;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+
+
+}
+
+.library {
+    background-color: #121212;
+    width: 100%;
+    height: 100%;
+    padding: 10px 4px 10px 4px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding-bottom: 48px;
+
+
+
+}
+
+.your-library {
+    height: 20px;
+    padding-left: 15px;
+    letter-spacing: 0.5px;
+    margin: 8px 0;
+}
+
+.your-library h4 {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.songList {
+    height: 100%;
+    overflow: auto;
+    margin-bottom: -8px;
+    scrollbar-width: thin;
+    scrollbar-color: #53535352 transparent;
+
+}
+
+.songList ul {
+    padding: 0 12px;
+
+}
+
+.songList ul li {
+    list-style-type: decimal;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    cursor: pointer;
+    border: 1px solid rgba(146, 143, 143, 0.491);
+    margin: 12px 0;
+    padding: 13px;
+    border-radius: 5px;
+    position: relative;
+
+}
+
+.songList ul li:hover {
+    background-color: #0000007e;
+    transition: background-color 0.3s ease;
+    transition: transform 0.3s ease;
+
+}
+
+.songList ul li:active {
+    transform: scale(0.97);
+    /* click effect */
+}
+
+.songList ul li .info {
+
+    width: 50%;
+
+}
+
+.song-title-library {
+    font-family: 'Roboto';
+    font-weight: 500;
+    color: #fff;
+    max-width: 11vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+}
+
+.artist-title-library {
+    font-size: small;
+    font-weight: 400;
+    color: #b3b3b3;
+    max-width: 10vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+}
+
+
+
+
+
+
+.footer {
+    height: 50px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    /*whenever we use position: absolute; we always have to declare height and width of the element */
+    background-color: #121212;
+    border-radius: 10px;
+
+
+}
+
+.footer-block {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    height: 134px;
+    gap: 0 20px;
+    padding: 0px 25px;
+    margin-top: 35px;
+    column-gap: 40px;
+
+}
+
+.footer-block a {
+
+    color: #ababab;
+    text-decoration: none;
+    font-size: small;
+    line-height: 2.5;
+}
+
+.footer-btn {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+}
+
+.cookiesbtn {
+    width: 110px;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    background: transparent;
+    color: #e8e8e8;
+    margin: 2px 0;
+    letter-spacing: 0.5px;
+}
+
+.language-btn {
+    width: 100px;
+    border-radius: 20px;
+    margin: 10px 10px;
+    padding: 5px 10px;
+    background: transparent;
+    color: white;
+    border: 1px solid #ababab;
+}
+
+.language-btn img {
+    width: 16px;
+    height: 16px;
+    margin-right: 5px;
+    filter: invert(1);
+    padding-top: 1px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.container-right {
+    width: 75vw;
+    padding-bottom: 40px;
+    /* ensures block3 isn’t hidden behind the playbar */
+    overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    /*right container scrollbar*/
+    scrollbar-color: #88888852 transparent;
+
+}
+
+
+
+
+.block1 {
+    background: linear-gradient(to bottom, #222222, #121212);
+    padding: 10px 0px 10px 35px;
+    /* padding block ke andar dete hai to uska color bhi block ka color hi hota hai  */
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+.songs h2 {
+
+    padding: 12px 8px 6px;
+
+}
+
+.playlist {
+
+    align-items: center;
+}
+
+.playlist-scroll-container {
+    position: relative;
+    width: 100%;
+    margin: auto;
+
+}
+
+.scroll-btn {
+    position: absolute;
+    top: 30%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    width: 42px;
+    height: 42px;
+    font-size: 28px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.scroll-btn:hover {
+    background: rgba(0, 0, 0, 0.9);
+}
+
+.scroll-btn.left {
+    left: -15px;
+}
+
+.scroll-btn.right {
+    right: 0px;
+}
+
+.playlist-cards {
+
+    gap: 4px;
+    overflow-x: auto;
+    display: flex;
+    align-items: center;
+
+    padding-bottom: 10px;
+    scrollbar-width: thin;
+    /*for firefox*/
+    scrollbar-color: #888 transparent;
+    /*for firefox*/
+    scrollbar-width: none;
+    /* hides scrollbar */
+}
+
+.playlist-card {
+    height: 310px;
+    width: 194px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    border-radius: 5px;
+
+}
+
+.playlist-card:hover {
+    background-color: #202020;
+    transition: background-color 0.3s ease;
+    transform: scale(1.02);
+    transition: transform 0.3s ease;
+
+}
+
+.playlist-card:active {
+    transform: scale(0.98);
+    /* click effect */
+}
+
+
+.playlist-card .image {
+    width: 171.5px;
+    height: 171.5px;
+    margin: 13px 11px;
+
+}
+
+.playlist-card img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+
+.playlist-card h3 {
+    padding: 0 13px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: inherit;
+    overflow: hidden;
+    max-height: 40px;
+
+
+}
+
+.playlist-card p {
+    padding: 0 13px;
+    font-size: smaller;
+    font-weight: 400;
+    color: #ababab;
+    margin: 5px 0;
+    overflow: hidden;
+    max-height: 64px;
+
+
+}
+
+.block2 {
+    background-color: #121212;
+    padding: 10px 0px 10px 35px;
+    cursor: pointer;
+}
+
+.singers h2 {
+    padding: 0px 8px 10px;
+}
+
+.artists {
+
+    align-items: center;
+}
+
+.artist-scroll-container {
+    position: relative;
+    width: 100%;
+    margin: auto;
+
+}
+
+.artist-scroll-btn {
+    position: absolute;
+    top: 37%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    width: 42px;
+    height: 42px;
+    font-size: 28px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.artist-scroll-btn:hover {
+    background: rgba(0, 0, 0, 0.9);
+}
+
+.artist-scroll-btn.left {
+    left: -15px;
+}
+
+.artist-scroll-btn.right {
+    right: 0px;
+}
+
+.artist-cards {
+
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    scrollbar-width: thin;
+    /*for firefox*/
+    scrollbar-color: #888 transparent;
+    /*for firefox*/
+    scrollbar-width: none;
+}
+
+
+
+.artist-card {
+    height: 250px;
+    width: 190px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    border-radius: 5px;
+
+}
+
+.artist-card:hover {
+    background-color: #202020;
+    transition: background-color 0.3s ease;
+    transform: scale(1.02);
+    transition: transform 0.3s ease;
+
+}
+
+.artist-card:active {
+    transform: scale(0.98);
+    /* click effect */
+}
+
+
+
+.artist-card .image {
+    width: 171.5px;
+    height: 171.5px;
+    margin: 12px 5px;
+
+}
+
+.artist-card img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.artist-card h3 {
+    padding: 0 13px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: inherit;
+    overflow: hidden;
+    max-height: 40px;
+
+
+}
+
+.artist-card p {
+    padding: 0 13px;
+    font-size: smaller;
+    font-weight: 400;
+    color: #ababab;
+    margin: 5px 0;
+    overflow: hidden;
+    max-height: 35px;
+
+
+}
+
+.block3 {
+    background-color: #121212;
+    padding: 20px 0px 10px 35px;
+    cursor: pointer;
+}
+
+.albums h2 {
+
+    padding: 5px 8px 4px;
+
+}
+
+.albums {
+
+    align-items: center;
+}
+
+.album-scroll-container {
+    position: relative;
+    width: 100%;
+    margin: auto;
+
+}
+
+.album-cards {
+
+    gap: 4px;
+    overflow-x: auto;
+    display: flex;
+    align-items: center;
+
+    padding-bottom: 10px;
+    scrollbar-width: thin;
+    /*for firefox*/
+    scrollbar-color: #888 transparent;
+    /*for firefox*/
+    scrollbar-width: none;
+    /* hides scrollbar */
+}
+
+.album-card {
+    height: 296px;
+    width: 194px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    border-radius: 5px;
+
+}
+
+.album-card:hover {
+    background-color: #202020;
+    transition: background-color 0.3s ease;
+    transform: scale(1.02);
+    transition: transform 0.3s ease;
+}
+
+.album-card:active {
+    transform: scale(0.98);
+    /* click effect */
+}
+
+.album-card .image {
+    width: 171.5px;
+    height: 171.5px;
+    margin: 13px 11px;
+
+}
+
+.album-card img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+
+.album-card h3 {
+    padding: 0 13px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: inherit;
+    overflow: hidden;
+    max-height: 40px;
+
+
+}
+
+.album-card p {
+    padding: 0 13px;
+    font-size: smaller;
+    font-weight: 400;
+    color: #ababab;
+    margin: 5px 0;
+    overflow: hidden;
+    max-height: 50px;
+
+
+}
+
+.block4 {
+    background-color: #121212;
+    padding: 20px 0px 10px 35px;
+    cursor: pointer;
+}
+
+.radios h2 {
+
+    padding: 0px 8px 4px;
+
+}
+
+.radios {
+
+    align-items: center;
+}
+
+.radio-scroll-container {
+    position: relative;
+    width: 100%;
+    margin: auto;
+
+}
+
+.radio-cards {
+
+    gap: 4px;
+    overflow-x: auto;
+    display: flex;
+    align-items: center;
+
+    padding-bottom: 10px;
+    scrollbar-width: thin;
+    /*for firefox*/
+    scrollbar-color: #888 transparent;
+    /*for firefox*/
+    scrollbar-width: none;
+    /* hides scrollbar */
+}
+
+.radio-card {
+    height: 296px;
+    width: 194px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    border-radius: 5px;
+
+}
+
+.radio-card:hover {
+    background-color: #202020;
+    transition: background-color 0.3s ease;
+    transform: scale(1.02);
+    transition: transform 0.3s ease;
+
+}
+
+.radio-card:active {
+    transform: scale(0.98);
+    /* click effect */
+}
+
+.radio-card .image {
+    width: 171.5px;
+    height: 171.5px;
+    margin: 13px 11px;
+
+}
+
+.radio-card img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+
+.radio-card h3 {
+    padding: 0 13px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: inherit;
+    overflow: hidden;
+    max-height: 40px;
+
+
+}
+
+.radio-card p {
+    padding: 0 13px;
+    font-size: smaller;
+    font-weight: 400;
+    color: #ababab;
+    margin: 5px 0;
+    overflow: hidden;
+    max-height: 50px;
+
+
+}
+
+
+
+
+.footer-container {
+    background-color: #121212;
+    color: #b3b3b3;
+    padding: 50px 80px;
+}
+
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+/* Top line */
+.footer-top-line {
+    border-top: 1px solid #333;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-bottom: 30px;
+    padding-top: 40px;
+}
+
+.footer-col {
+    min-width: 180px;
+    margin-bottom: 20px;
+}
+
+.footer-col h4 {
+    color: #fff;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    color: #b3b3b3;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #1db954;
+}
+
+.footer-socials {
+    margin: 20px 0;
+}
+
+.footer-socials a {
+    color: #fff;
+    font-size: 20px;
+    margin-right: 15px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-socials a:hover {
+    color: #1db954;
+}
+
+.footer-socials i:active {
+    transform: scale(1.17);
+    /* click effect */
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    width: 100%;
+}
+
+.footer-bottom ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 10px 0;
+}
+
+.footer-bottom ul li {
+    margin-right: 15px;
+}
+
+.footer-bottom ul li a {
+    color: #b3b3b3;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.footer-bottom ul li a:hover {
+    color: #1db954;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #b3b3b3;
+}
+
+
+
+
+
+
+
+
+.playbar {
+    width: 73vw;
+    position: relative;
+}
+
+
+
+.playbarmain {
+    position: fixed;
+    bottom: 0;
+    margin-left: 0px;
+    width: 73vw;
+    background: linear-gradient(90deg, #1c1c1c, #101010);
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #333;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    gap: 20px;
+}
+
+.now-playing {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 20vw;
+}
+
+.now-playing img {
+    width: 55px;
+    height: 55px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(255, 255, 255, 0.1);
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.song-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#song-title {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.1px;
+    color: #fff;
+    max-width: 12vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+#artist-title {
+    font-size: small;
+    font-weight: 400;
+    color: #b3b3b3;
+    max-width: 10vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.middle-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 30vw;
+    position: relative;
+    left: 4%;
+    margin-left: -50px;
+
+}
+
+.playbuttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+}
+
+.playbuttons i {
+    cursor: pointer;
+    font-size: 18px;
+    color: #b3b3b3;
+    transition: all 0.2s ease-in-out;
+}
+
+.playbuttons i:hover {
+    color: #1db954;
+    /* Spotify green accent */
+    transform: scale(1.2);
+}
+
+.playbuttons i:active {
+    transform: scale(0.95);
+    /* click effect */
+}
+
+#playPause {
+    font-size: 24px;
+    color: #fff;
+}
+
+.seekbar-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#seekbar {
+    flex: 1;
+    accent-color: #1db954;
+    height: 4px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 22vw;
+}
+
+.volume {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: absolute;
+    right: 8%;
+
+
+}
+
+.volume i:active {
+    transform: scale(1.15);
+    /* click effect */
+}
+
+.volume input {
+
+    accent-color: #1db954;
+    width: 10vw;
+    height: 6px;
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 800px) {
+    .nav {
+        height: 40px;
+    }
+
+    .logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .middle_nav {
+        position: relative;
+        left: -100px;
+        /* Adjust middle_nav position for right after the logo */
+        margin-left: 125px;
+        /* for avoiding overlap with the logo */
+        gap: 10px;
+
+    }
+
+    .home {
+        width: 40px;
+        height: 40px;
+    }
+
+    .home img {
+        width: 20px;
+    }
+
+    .searchbar-wrap {
+        width: 40px;
+        height: 40px;
+        border-radius: 45px;
+
+    }
+
+    .searchbar {
+
+        border-radius: 45px;
+        width: 40px;
+        height: 40px;
+    }
+
+    .searchbar img {
+        width: 20px;
+    }
+
+    .searchbar input {
+        display: none;
+        /*searchbar will not display*/
+    }
+
+    .signupbtn {
+        font-size: small;
+    }
+
+    .loginbtn {
+        height: 40px;
+        width: 80px;
+        padding: 10px 5px;
+        font-size: small;
+    }
+
+    .nav_right {
+        gap: 20px;
+    }
+
+    .premium-support-download {
+        gap: 10px;
+    }
+
+}

@@ -1,0 +1,2685 @@
+{
+  "music": [
+    {
+      "title": "Darkhaast",
+      "artist": "Arijit Singh, Sunidhi Chauhan",
+      "file": "Darkhaast.mp3",
+      "cover": "covers/Darkhaast.jpg"
+    },
+    {
+      "title": "Chahun Main Ya Naa",
+      "artist": "Arijit Singh, Palak Muchhal",
+      "file": "Chahun Main Ya Naa.mp3",
+      "cover": "covers/Aashiqui 2.jpg"
+    },
+    {
+      "title": "Kya Mujhe Pyar Hai",
+      "artist": "KK",
+      "file": "Kya Mujhe Pyar Hai.mp3",
+      "cover": "covers/Kya Mujhe Pyar Hai.jpg"
+    },
+    {
+      "title": "Falak Tak",
+      "artist": "Udit Narayan, Mahalaxmi Iyer",
+      "file": "Falak Tak.mp3",
+      "cover": "covers/Falak Tak.jpg"
+    },
+    {
+      "title": "Khuda Jaane",
+      "artist": "KK, Shilpa Rao",
+      "file": "Khuda Jaane.mp3",
+      "cover": "covers/Khuda Jaane.jpg"
+    },
+    {
+      "title": "Chand Sifarish",
+      "artist": "Shaan, Kailash Kher",
+      "file": "Chand Sifarish.mp3",
+      "cover": "covers/Chand Sifarish.jpg"
+    },
+    {
+      "title": "Tum Hi Ho",
+      "artist": "Arijit Singh",
+      "file": "Tum Hi Ho.mp3",
+      "cover": "covers/Aashiqui 2.jpg"
+    },
+    {
+      "title": "Soni De Nakhre",
+      "artist": "Suraj Jagan, Jassi",
+      "file": "Soni De Nakhre.mp3",
+      "cover": "covers/Soni De Nakhre.jpg"
+    },
+    {
+      "title": "Mere Brother Ki Dulhan",
+      "artist": "KK",
+      "file": "Mere Brother Ki Dulhan.mp3",
+      "cover": "covers/Mere Brother Ki Dulhan.jpg"
+    },
+    {
+      "title": "Chammak Challo (Remixed By Dj A-Myth)",
+      "artist": "Akon, Hamsika Iyer",
+      "file": "Chammak Challo (Remixed By Dj A-Myth).mp3",
+      "cover": "covers/Chammak Challo (Remixed By Dj A-Myth).jpg"
+    },
+    {
+      "title": "Tainu Leke",
+      "artist": "Sonu Nigam",
+      "file": "Tainu Leke.mp3",
+      "cover": "covers/Tainu Leke.jpg"
+    },
+    {
+      "title": "Tera Hone Laga Hoon - Nikhil Iyer Version",
+      "artist": "Atif Aslam, Alisha Chinai",
+      "file": "Tera Hone Laga Hoon - Nikhil Iyer Version.mp3",
+      "cover": "covers/Tera Hone Laga Hoon - Nikhil Iyer Version.jpg"
+    },
+    {
+      "title": "Tum Mile",
+      "artist": "Neeraj Shridhar",
+      "file": "Tum Mile.mp3",
+      "cover": "covers/Tum Mile.jpg"
+    },
+    {
+      "title": "Tum Se Hi",
+      "artist": "Mohit Chauhan",
+      "file": "Tum Se Hi.mp3",
+      "cover": "covers/Tum Se Hi.jpg"
+    },
+    {
+      "title": "Kabhi Jo Baadal Barse",
+      "artist": "Arijit Singh",
+      "file": "Kabhi Jo Baadal Barse.mp3",
+      "cover": "covers/Kabhi Jo Baadal Barse.jpg"
+    },
+    {
+      "title": "Khamoshiyan",
+      "artist": "Arijit Singh",
+      "file": "Khamoshiyan.mp3",
+      "cover": "covers/Khamoshiyan.jpg"
+    },
+    {
+      "title": "Agar Tum Saath Ho",
+      "artist": "Arijit Singh, Alka Yagnik",
+      "file": "Agar Tum Saath Ho.mp3",
+      "cover": "covers/Agar Tum Saath Ho.jpg"
+    },
+    {
+      "title": "Ambaran",
+      "artist": "Arijit Singh",
+      "file": "Ambaran.mp3",
+      "cover": "covers/Ambaran.jpg"
+    },
+    {
+      "title": "Baatein Ye Kabhi Na",
+      "artist": "Arijit Singh",
+      "file": "Baatein Ye Kabhi Na.mp3",
+      "cover": "covers/Baatein Ye Kabhi Na.jpg"
+    },
+    {
+      "title": "Bikhara",
+      "artist": "Arijit Singh",
+      "file": "Bikhara.mp3",
+      "cover": "covers/Bikhara.jpg"
+    },
+    {
+      "title": "Chal Ghar Chalen",
+      "artist": "Arijit Singh",
+      "file": "Chal Ghar Chalen.mp3",
+      "cover": "covers/Chal Ghar Chalen.jpg"
+    },
+    {
+      "title": "Chal Wahan Jaate Hain",
+      "artist": "Arijit Singh",
+      "file": "Chal Wahan Jaate Hain.mp3",
+      "cover": "covers/Chal Wahan Jaate Hain.jpg"
+    },
+    {
+      "title": "Dil Ko Maine Di Kasam",
+      "artist": "Arijit Singh, Asim Riaz",
+      "file": "Dil Ko Maine Di Kasam.mp3",
+      "cover": "covers/Dil Ko Maine Di Kasam.jpg"
+    },
+    {
+      "title": "Bhula Dena",
+      "artist": "Mustafa Zahid",
+      "file": "Bhula Dena.mp3",
+      "cover": "covers/Aashiqui 2.jpg"
+    },
+    {
+      "title": "Aashiqui 2 Mashup",
+      "artist": "Kiran Kamath (Remixer), Arijit Singh, Ankit Tiwari, Palak Muchhal, Tulsi Kumar, K.K., Mustafa Zahid, Shreya Ghoshal",
+      "file": "Aashiqui 2 Mashup.mp3",
+      "cover": "covers/Aashiqui 2.jpg"
+    },
+    {
+      "title": "Tum Hi Ho",
+      "artist": "Arijit Singh",
+      "file": "Tum Hi Ho.mp3",
+      "cover": "covers/Aashiqui 2.jpg"
+    },
+    {
+      "title": "Girl I Need You",
+      "artist": "Arijit Singh",
+      "file": "Girl I Need You.mp3",
+      "cover": "covers/Girl I Need You.jpg"
+    },
+    {
+      "title": "Hamari Adhuri Kahani",
+      "artist": "Arijit Singh",
+      "file": "Hamari Adhuri Kahani.mp3",
+      "cover": "covers/Hamari Adhuri Kahani.jpg"
+    },
+    {
+      "title": "Humdard",
+      "artist": "Arijit Singh",
+      "file": "Humdard.mp3",
+      "cover": "covers/Humdard.jpg"
+    },
+    {
+      "title": "Ijazat",
+      "artist": "Arijit Singh",
+      "file": "Ijazat.mp3",
+      "cover": "covers/Ijazat.jpg"
+    },
+    {
+      "title": "Ishq Mubarak",
+      "artist": "Arijit Singh",
+      "file": "Ishq Mubarak.mp3",
+      "cover": "covers/Ishq Mubarak.jpg"
+    },
+    {
+      "title": "Itni Si Baat Hain",
+      "artist": "Arijit Singh, Antara Mitra",
+      "file": "Itni Si Baat Hain.mp3",
+      "cover": "covers/Itni Si Baat Hain.jpg"
+    },
+    {
+      "title": "Lo Maan Liya",
+      "artist": "Arijit Singh",
+      "file": "Lo Maan Liya.mp3",
+      "cover": "covers/Lo Maan Liya.jpg"
+    },
+    {
+      "title": "Main Dhoondne Ko Zamaane Mein",
+      "artist": "Arijit Singh",
+      "file": "Main Dhoondne Ko Zamaane Mein.mp3",
+      "cover": "covers/Main Dhoondne Ko Zamaane Mein.jpg"
+    },
+    {
+      "title": "Mareez - E - Ishq",
+      "artist": "Arijit Singh",
+      "file": "Mareez - E - Ishq.mp3",
+      "cover": "covers/Mareez - E - Ishq.jpg"
+    },
+    {
+      "title": "Mera Pyar Tera Pyar",
+      "artist": "Arijit Singh",
+      "file": "Mera Pyar Tera Pyar.mp3",
+      "cover": "covers/Mera Pyar Tera Pyar.jpg"
+    },
+    {
+      "title": "Milne Hai Mujhse Aayi",
+      "artist": "Arijit Singh",
+      "file": "Milne Hai Mujhse Aayi.mp3",
+      "cover": "covers/Milne Hai Mujhse Aayi.jpg"
+    },
+    {
+      "title": "Muskurane",
+      "artist": "Arijit Singh",
+      "file": "Muskurane.mp3",
+      "cover": "covers/Muskurane.jpg"
+    },
+    {
+      "title": "Pal",
+      "artist": "Arijit Singh",
+      "file": "Pal.mp3",
+      "cover": "covers/Pal.jpg"
+    },
+    {
+      "title": "Phir Mohabbat",
+      "artist": "Arijit Singh, Mohammad Irfan, Saim Bhatt",
+      "file": "Phir Mohabbat.mp3",
+      "cover": "covers/Phir Mohabbat.jpg"
+    },
+    {
+      "title": "Raaz Aankhein Teri",
+      "artist": "Arijit Singh",
+      "file": "Raaz Aankhein Teri.mp3",
+      "cover": "covers/Raaz Aankhein Teri.jpg"
+    },
+    {
+      "title": "Roke Na Ruke Naina",
+      "artist": "Arijit Singh",
+      "file": "Roke Na Ruke Naina.mp3",
+      "cover": "covers/Roke Na Ruke Naina.jpg"
+    },
+    {
+      "title": "Salamat",
+      "artist": "Arijit Singh, Tulsi Kumar",
+      "file": "Salamat.mp3",
+      "cover": "covers/Salamat.jpg"
+    },
+    {
+      "title": "Sawan Aaya Hai",
+      "artist": "Arijit Singh",
+      "file": "Sawan Aaya Hai.mp3",
+      "cover": "covers/Sawan Aaya Hai.jpg"
+    },
+    {
+      "title": "Shayad",
+      "artist": "Arijit Singh",
+      "file": "Shayad.mp3",
+      "cover": "covers/Shayad.jpg"
+    },
+    {
+      "title": "Suno Na Sangemarmar",
+      "artist": "Arijit Singh",
+      "file": "Suno Na Sangemarmar.mp3",
+      "cover": "covers/Suno Na Sangemarmar.jpg"
+    },
+    {
+      "title": "Thodi Jagah",
+      "artist": "Arijit Singh",
+      "file": "Thodi Jagah.mp3",
+      "cover": "covers/Thodi Jagah.jpg"
+    },
+    {
+      "title": "Tum Hi Ho",
+      "artist": "Arijit Singh",
+      "file": "Tum Hi Ho.mp3",
+      "cover": "covers/Tum Hi Ho.jpg"
+    },
+    {
+      "title": "Uska Hi Banana",
+      "artist": "Arijit Singh",
+      "file": "Uska Hi Banana.mp3",
+      "cover": "covers/Uska Hi Banana.jpg"
+    },
+    {
+      "title": "Ranjha (From Shershaah)",
+      "artist": "B Praak, Jasleen Royal",
+      "file": "Ranjha (From Shershaah).mp3",
+      "cover": "covers/Ranjha.jpg"
+    },
+    {
+      "title": "Papa Kahte Hain",
+      "artist": "Udit Narayan",
+      "file": "Papa Kahte Hain.mp3",
+      "cover": "covers/Papa Kahte Hain.jpg"
+    },
+    {
+      "title": "Kabhi Khushi Kabhie Gham",
+      "artist": "Lata Mangeshkar, Jatin-Lalit",
+      "file": "Kabhi Khushi Kabhie Gham.mp3",
+      "cover": "covers/Kabhi Khushi Kabhi Gham.jpg"
+    },
+    {
+      "title": "Bole Chudiyan",
+      "artist": "Amit Kumar, Sonu Nigam, Alka Yagnik, Udit Narayan, Kavita Krishnamurthy",
+      "file": "Bole Chudiyan.mp3",
+      "cover": "covers/Kabhi Khushi Kabhi Gham.jpg"
+    },
+    {
+      "title": "Suraj Hua Maddham",
+      "artist": "Sonu Nigam, Alka Yagnik",
+      "file": "Suraj Hua Maddham.mp3",
+      "cover": "covers/Kabhi Khushi Kabhi Gham.jpg"
+    },
+    {
+      "title": "Yeh Ladka Hai Allah",
+      "artist": "Udit Narayan, Alka Yagnik",
+      "file": "Yeh Ladka Hai Allah.mp3",
+      "cover": "covers/Kabhi Khushi Kabhi Gham.jpg"
+    },
+    {
+      "title": "Say Shava Shava",
+      "artist": "Sudesh Bhosle, Alka Yagnik",
+      "file": "Say Shava Shava.mp3",
+      "cover": "covers/Kabhi Khushi Kabhi Gham.jpg"
+    },
+    {
+      "title": "Milne Hai Mujhse Aayi",
+      "artist": "Arijit Singh",
+      "file": "Milne Hai Mujhse Aayi.mp3",
+      "cover": "covers/Aashiqui 2.jpg"
+    },
+    {
+      "title": "Aasan Nahin Yahan",
+      "artist": "Arijit Singh",
+      "file": "Aasan Nahin Yahan.mp3",
+      "cover": "covers/Aashiqui 2.jpg"
+    },
+    {
+      "title": "Tumhe Jo Maine Dekha",
+      "artist": "Abhijeet Bhattacharya, Sunidhi Chauhan",
+      "file": "Tumhe Jo Maine Dekha.mp3",
+      "cover": "covers/Tumhe Jo Maine Dekha.jpg"
+    },
+    {
+      "title": "Tumse Milke Dil Ka",
+      "artist": "Sonu Nigam, Alka Yagnik",
+      "file": "Tumse Milke Dil Ka.mp3",
+      "cover": "covers/Tumse Milke Dil Ka.jpg"
+    },
+    {
+      "title": "Uff Teri Adaa",
+      "artist": "Shankar Mahadevan, Alka Yagnik",
+      "file": "Uff Teri Adaa.mp3",
+      "cover": "covers/Uff Teri Adaa.jpg"
+    },
+    {
+      "title": "Woh Ladki Hai Kahan",
+      "artist": "Shaan, Kavita Krishnamurthy",
+      "file": "Woh Ladki Hai Kahan.mp3",
+      "cover": "covers/Woh Ladki Hai Kahan.jpg"
+    },
+    {
+      "title": "Ye Ishq Hai",
+      "artist": "Shreya Ghoshal",
+      "file": "Ye Ishq Hai.mp3",
+      "cover": "covers/Ye Ishq Hai.jpg"
+    },
+    {
+      "title": "You Are My Soniya",
+      "artist": "Sonu Nigam, Alka Yagnik",
+      "file": "You Are My Soniya.mp3",
+      "cover": "covers/You Are My Soniya.jpg"
+    },
+    {
+      "title": "You're My Love",
+      "artist": "KK",
+      "file": "You're My Love.mp3",
+      "cover": "covers/You're My Love.jpg"
+    },
+    {
+      "title": "Aao Milo Chalo",
+      "artist": "Shaan, Udit Narayan",
+      "file": "Aao Milo Chalo.mp3",
+      "cover": "covers/Aao Milo Chalo.jpg"
+    },
+    {
+      "title": "Abhi Kuch Dino Se",
+      "artist": "Mohit Chauhan",
+      "file": "Abhi Kuch Dino Se.mp3",
+      "cover": "covers/Abhi Kuch Dino Se.jpg"
+    },
+    {
+      "title": "Ajab Si",
+      "artist": "KK",
+      "file": "Ajab Si.mp3",
+      "cover": "covers/Ajab Si.jpg"
+    },
+    {
+      "title": "Tere Liye",
+      "artist": "Lata Mangeshkar, Roop Kumar Rathod",
+      "file": "Tere Liye.mp3",
+      "cover": "covers/Veer Zaara.jpg"
+    },
+    {
+      "title": "Main Yahaan Hoon",
+      "artist": "Udit Narayan",
+      "file": "Main Yahaan Hoon.mp3",
+      "cover": "covers/Veer Zaara.jpg"
+    },
+    {
+      "title": "Aisa Des Hai Mera",
+      "artist": "Lata Mangeshkar, Udit Narayan, Gurdas Maan, Pritha Majumder",
+      "file": "Aisa Des Hai Mera.mp3",
+      "cover": "covers/Veer Zaara.jpg"
+    },
+    {
+      "title": "Yeh Hum Aa Gaye Hain Kahaan",
+      "artist": "Lata Mangeshkar, Udit Narayan",
+      "file": "Yeh Hum Aa Gaye Hain Kahaan.mp3",
+      "cover": "covers/Veer Zaara.jpg"
+    },
+    {
+      "title": "Do Pal",
+      "artist": "Lata Mangeshkar, Sonu Nigam",
+      "file": "Do Pal.mp3",
+      "cover": "covers/Veer Zaara.jpg"
+    },
+    {
+      "title": "Lodi",
+      "artist": "Lata Mangeshkar, Udit Narayan, Gurdas Maan",
+      "file": "Lodi.mp3",
+      "cover": "covers/Veer Zaara.jpg"
+    },
+    {
+      "title": "Ambarsariya",
+      "artist": "Sona Mohapatra",
+      "file": "Ambarsariya.mp3",
+      "cover": "covers/Ambarsariya.jpg"
+    },
+    {
+      "title": "Badtameez Dil",
+      "artist": "Benny Dayal, Shefali Alvares",
+      "file": "Badtameez Dil.mp3",
+      "cover": "covers/Badtameez Dil.jpg"
+    },
+    {
+      "title": "Bahara",
+      "artist": "Shreya Ghoshal, Sona Mohapatra",
+      "file": "Bahara.mp3",
+      "cover": "covers/Bahara.jpg"
+    },
+    {
+      "title": "Buddhu Sa Mann",
+      "artist": "Armaan Malik",
+      "file": "Buddhu Sa Mann.mp3",
+      "cover": "covers/Buddhu Sa Mann.jpg"
+    },
+    {
+      "title": "Chiggy Wiggy",
+      "artist": "Salim Merchant, Kylie Minogue",
+      "file": "Chiggy Wiggy.mp3",
+      "cover": "covers/Chiggy Wiggy.jpg"
+    },
+    {
+      "title": "Deewana Hai Dekho",
+      "artist": "Sonu Nigam, Shreya Ghoshal",
+      "file": "Deewana Hai Dekho.mp3",
+      "cover": "covers/Deewana Hai Dekho.jpg"
+    },
+    {
+      "title": "Dil Dhadakne Do",
+      "artist": "Joi Barua, Suraj Jagan",
+      "file": "Dil Dhadakne Do.mp3",
+      "cover": "covers/Dil Dhadakne Do.jpg"
+    },
+    {
+      "title": "Dil Dooba",
+      "artist": "Sonu Nigam, Shreya Ghoshal",
+      "file": "Dil Dooba.mp3",
+      "cover": "covers/Dil Dooba.jpg"
+    },
+    {
+      "title": "Dilbara",
+      "artist": "Wadali Brothers (Puranchand Wadali, Pyarelal Wadali)",
+      "file": "Dilbara.mp3",
+      "cover": "covers/Dilbara.jpg"
+    },
+    {
+      "title": "Dupatta Tera Nau Rang Da",
+      "artist": "Sonu Nigam, Anuradha Sriram",
+      "file": "Dupatta Tera Nau Rang Da.mp3",
+      "cover": "covers/Dupatta Tera Nau Rang Da.jpg"
+    },
+    {
+      "title": "Dus Bahane",
+      "artist": "KK, Shaan",
+      "file": "Dus Bahane.mp3",
+      "cover": "covers/Dus Bahane.jpg"
+    },
+    {
+      "title": "Hum Tum",
+      "artist": "Babul Supriyo, Alka Yagnik",
+      "file": "Hum Tum.mp3",
+      "cover": "covers/Hum Tum.jpg"
+    },
+    {
+      "title": "Isq Risk",
+      "artist": "Rahat Fateh Ali Khan, Shreya Ghoshal",
+      "file": "Isq Risk.mp3",
+      "cover": "covers/Isq Risk.jpg"
+    },
+    {
+      "title": "Jaane Kyun (From Dostana)",
+      "artist": "Vishal Dadlani",
+      "file": "Jaane Kyun (From Dostana).mp3",
+      "cover": "covers/Jaane Kyun (From Dostana).jpg"
+    },
+    {
+      "title": "Jab Mila Tu",
+      "artist": "Vishal Dadlani, Anusha Mani",
+      "file": "Jab Mila Tu.mp3",
+      "cover": "covers/Jab Mila Tu.jpg"
+    },
+    {
+      "title": "Kabhi Kabhi Aditi",
+      "artist": "Rashid Ali",
+      "file": "Kabhi Kabhi Aditi.mp3",
+      "cover": "covers/Kabhi Kabhi Aditi.jpg"
+    },
+    {
+      "title": "Khabar Nahi",
+      "artist": "Vishal Dadlani, Shreya Ghoshal",
+      "file": "Khabar Nahi.mp3",
+      "cover": "covers/Khabar Nahi.jpg"
+    },
+    {
+      "title": "Piya Aaye Na",
+      "artist": "K.K., Tulsi Kumar",
+      "file": "Piya Aaye Na.mp3",
+      "cover": "covers/Aashiqui 2.jpg"
+    },
+    {
+      "title": "Hum Mar Jayenge",
+      "artist": "Arijit Singh, Tulsi Kumar",
+      "file": "Hum Mar Jayenge.mp3",
+      "cover": "covers/Aashiqui 2.jpg"
+    },
+    {
+      "title": "Sunn Raha Hai",
+      "artist": "Ankit Tiwari",
+      "file": "Sunn Raha Hai.mp3",
+      "cover": "covers/Aashiqui 2.jpg"
+    },
+    {
+      "title": "Kiya Kiya",
+      "artist": "Shaan, Sunidhi Chauhan",
+      "file": "Kiya Kiya.mp3",
+      "cover": "covers/Kiya Kiya.jpg"
+    },
+    {
+      "title": "Koi Mil Gaya",
+      "artist": "Udit Narayan, Alka Yagnik",
+      "file": "Koi Mil Gaya.mp3",
+      "cover": "covers/Koi Mil Gaya.jpg"
+    },
+    {
+      "title": "Maahi Ve",
+      "artist": "Udit Narayan, Sadhana Sargam",
+      "file": "Maahi Ve.mp3",
+      "cover": "covers/Maahi Ve.jpg"
+    },
+    {
+      "title": "Main Hoon Na",
+      "artist": "Sonu Nigam, Shreya Ghoshal",
+      "file": "Main Hoon Na.mp3",
+      "cover": "covers/Main Hoon Na.jpg"
+    },
+    {
+      "title": "Pappu Can't Dance",
+      "artist": "Sukhwinder Singh, Monali Thakur",
+      "file": "Pappu Can't Dance.mp3",
+      "cover": "covers/Pappu Can't Dance.jpg"
+    },
+    {
+      "title": "Raataan Lambiyan (From Shershaah)",
+      "artist": "Jubin Nautiyal, Asees Kaur",
+      "file": "Raataan Lambiyan (From Shershaah).mp3",
+      "cover": "covers/Raataan Lambiyan (From Shershaah).jpg"
+    },
+    {
+      "title": "Aanewala Pal Janewala Hai (From Gol Maal)",
+      "artist": "Kishore Kumar",
+      "file": "Aanewala Pal Janewala Hai (From Gol Maal).mp3",
+      "cover": "covers/Aanewala Pal Janewala Hai (From Gol Maal).jpg"
+    },
+    {
+      "title": "Are Diwano Mujhe Pehchano (From Don)",
+      "artist": "Kishore Kumar",
+      "file": "Are Diwano Mujhe Pehchano (From Don).mp3",
+      "cover": "covers/Are Diwano Mujhe Pehchano (From Don).jpg"
+    },
+    {
+      "title": "Chammak Challo (Remixed By Dj Khushi)",
+      "artist": "Akon, Hamsika Iyer",
+      "file": "Chammak Challo (Remixed By Dj Khushi).mp3",
+      "cover": "covers/Chammak Challo (Remixed By Dj Khushi).jpg"
+    },
+    {
+      "title": "Bachna Ae Hasinon Lo Main Aa Gaya",
+      "artist": "Kishore Kumar",
+      "file": "Bachna Ae Hasinon Lo Main Aa Gaya.mp3",
+      "cover": "covers/Bachna Ae Hasinon Lo Main Aa Gaya.jpg"
+    },
+    {
+      "title": "Chalte Chalte",
+      "artist": "Kishore Kumar",
+      "file": "Chalte Chalte.mp3",
+      "cover": "covers/Chalte Chalte.jpg"
+    },
+    {
+      "title": "Dil Ka Bhanwar Kare Pukar",
+      "artist": "Mohammed Rafi",
+      "file": "Dil Ka Bhanwar Kare Pukar.mp3",
+      "cover": "covers/Dil Ka Bhanwar Kare Pukar.jpg"
+    },
+    {
+      "title": "Jeena Yahan Marna Yahan",
+      "artist": "Mukesh",
+      "file": "Jeena Yahan Marna Yahan.mp3",
+      "cover": "covers/Jeena Yahan Marna Yahan.jpg"
+    },
+    {
+      "title": "Khaike Paan Banaras Wala",
+      "artist": "Kishore Kumar",
+      "file": "Khaike Paan Banaras Wala.mp3",
+      "cover": "covers/Khaike Paan Banaras Wala.jpg"
+    },
+    {
+      "title": "Mera Jeevan Kora Kagaz",
+      "artist": "Kishore Kumar",
+      "file": "Mera Jeevan Kora Kagaz.mp3",
+      "cover": "covers/Mera Jeevan Kora Kagaz.jpg"
+    },
+    {
+      "title": "Mera Joota Hai Japani",
+      "artist": "Mukesh",
+      "file": "Mera Joota Hai Japani.mp3",
+      "cover": "covers/Mera Joota Hai Japani.jpg"
+    },
+    {
+      "title": "Mere Sapnon Ki Rani",
+      "artist": "Kishore Kumar",
+      "file": "Mere Sapnon Ki Rani.mp3",
+      "cover": "covers/Mere Sapnon Ki Rani.jpg"
+    },
+    {
+      "title": "Neele Ambar Par",
+      "artist": "Kishore Kumar",
+      "file": "Neele Ambar Par.mp3",
+      "cover": "covers/Neele Ambar Par.jpg"
+    },
+    {
+      "title": "Ghar Aaja Pardesi",
+      "artist": "Manpreet Kaur, Pamela Chopra",
+      "file": "Ghar Aaja Pardesi.mp3",
+      "cover": "covers/Dilwale Dulhania Le Jayenge.jpg"
+    },
+    {
+      "title": "RukJa O Dil Deewane",
+      "artist": "Udit Narayan",
+      "file": "RukJa O Dil Deewane.mp3",
+      "cover": "covers/Dilwale Dulhania Le Jayenge.jpg"
+    },
+    {
+      "title": "Ho Gaya Hai Tujhko To Pyar Sajna",
+      "artist": "Lata Mangeshkar, Udit Narayan",
+      "file": "Ho Gaya Hai Tujhko To Pyar Sajna.mp3",
+      "cover": "covers/Dilwale Dulhania Le Jayenge.jpg"
+    },
+    {
+      "title": "Zara Sa Jhoom Loon Main",
+      "artist": "Asha Bhosle, Abhijeet Bhattacharya",
+      "file": "Zara Sa Jhoom Loon Main.mp3",
+      "cover": "covers/Dilwale Dulhania Le Jayenge.jpg"
+    },
+    {
+      "title": "Mehndi Laga Ke Rakhna",
+      "artist": "Lata Mangeshkar, Udit Narayan",
+      "file": "Mehndi Laga Ke Rakhna.mp3",
+      "cover": "covers/Dilwale Dulhania Le Jayenge.jpg"
+    },
+    {
+      "title": "Mere Khwabon Mein",
+      "artist": "Lata Mangeshkar",
+      "file": "Mere Khwabon Mein.mp3",
+      "cover": "covers/Dilwale Dulhania Le Jayenge.jpg"
+    },
+    {
+      "title": "Tujhe Dekha To",
+      "artist": "Lata Mangeshkar, Kumar Sanu",
+      "file": "Tujhe Dekha To.mp3",
+      "cover": "covers/Dilwale Dulhania Le Jayenge.jpg"
+    },
+    {
+      "title": "Roop Tera Mastana",
+      "artist": "Kishore Kumar",
+      "file": "Roop Tera Mastana.mp3",
+      "cover": "covers/Roop Tera Mastana.jpg"
+    },
+    {
+      "title": "Tere Bina Zindagi Se",
+      "artist": "Lata Mangeshkar, Kishore Kumar",
+      "file": "Tere Bina Zindagi Se.mp3",
+      "cover": "covers/Tere Bina Zindagi Se.jpg"
+    },
+    {
+      "title": "Itna Na Mujhse Tu Pyar Badha",
+      "artist": "Lata Mangeshkar, Suresh Wadkar",
+      "file": "Itna Na Mujhse Tu Pyar Badha.mp3",
+      "cover": "covers/Itna Na Mujhse Tu Pyar Badha.jpg"
+    },
+    {
+      "title": "Jab Koi Baat Bigad Jaye",
+      "artist": "Kumar Sanu, Sadhana Sargam",
+      "file": "Jab Koi Baat Bigad Jaye.mp3",
+      "cover": "covers/Jab Koi Baat Bigad Jaye.jpg"
+    },
+    {
+      "title": "Kisi Ki Muskurahaton Se",
+      "artist": "Mukesh",
+      "file": "Kisi Ki Muskurahaton Se.mp3",
+      "cover": "covers/Kisi Ki Muskurahaton Se.jpg"
+    },
+    {
+      "title": "Likhe Jo Khat Tujhe",
+      "artist": "Mohammed Rafi",
+      "file": "Likhe Jo Khat Tujhe.mp3",
+      "cover": "covers/Likhe Jo Khat Tujhe.jpg"
+    },
+    {
+      "title": "Mere Mehboob Qayamat Hogi",
+      "artist": "Mohammed Rafi",
+      "file": "Mere Mehboob Qayamat Hogi.mp3",
+      "cover": "covers/Mere Mehboob Qayamat Hogi.jpg"
+    },
+    {
+      "title": "Chammak Challo",
+      "artist": "Akon, Hamsika Iyer",
+      "file": "Chammak Challo.mp3",
+      "cover": "covers/Chammak Challo.jpg"
+    },
+    {
+      "title": "Mere Rang Mein Rangne Wali",
+      "artist": "S. P. Balasubrahmanyam",
+      "file": "Mere Rang Mein Rangne Wali.mp3",
+      "cover": "covers/Mere Rang Mein Rangne Wali.jpg"
+    },
+    {
+      "title": "Neend Churayee Meri",
+      "artist": "Kumar Sanu, Alka Yagnik",
+      "file": "Neend Churayee Meri.mp3",
+      "cover": "covers/Neend Churayee Meri.jpg"
+    },
+    {
+      "title": "Pehli Pehli Baar Mohabbat Ki Hai",
+      "artist": "Kumar Sanu, Alka Yagnik",
+      "file": "Pehli Pehli Baar Mohabbat Ki Hai.mp3",
+      "cover": "covers/Pehli Pehli Baar Mohabbat Ki Hai.jpg"
+    },
+    {
+      "title": "Phir Wohi Raat Hai Khwab Ki",
+      "artist": "Kishore Kumar",
+      "file": "Phir Wohi Raat Hai Khwab Ki.mp3",
+      "cover": "covers/Phir Wohi Raat Hai Khwab Ki.jpg"
+    },
+    {
+      "title": "Saawan Ke Jhoolon Ne",
+      "artist": "Lata Mangeshkar, Mohammed Rafi",
+      "file": "Saawan Ke Jhoolon Ne.mp3",
+      "cover": "covers/Saawan Ke Jhoolon Ne.jpg"
+    },
+    {
+      "title": "Sandese Aate Hai - From Border",
+      "artist": "Sonu Nigam, Roop Kumar Rathod",
+      "file": "Sandese Aate Hai - From Border.mp3",
+      "cover": "covers/Sandese Aate Hai - From Border.jpg"
+    },
+    {
+      "title": "Sochenge Tumhe Pyar",
+      "artist": "Kumar Sanu",
+      "file": "Sochenge Tumhe Pyar.mp3",
+      "cover": "covers/Sochenge Tumhe Pyar.jpg"
+    },
+    {
+      "title": "Tera Naam Liya",
+      "artist": "Manhar Udhas, Anuradha Paudwal",
+      "file": "Tera Naam Liya.mp3",
+      "cover": "covers/Tera Naam Liya.jpg"
+    },
+    {
+      "title": "Teri Yaad Yaad Yaad",
+      "artist": "Ghulam Ali",
+      "file": "Teri Yaad Yaad Yaad.mp3",
+      "cover": "covers/Teri Yaad Yaad Yaad.jpg"
+    },
+    {
+      "title": "Tumko Bhi To Aisa Kuchh Hota",
+      "artist": "Kumar Sanu, Alka Yagnik",
+      "file": "Tumko Bhi To Aisa Kuchh Hota.mp3",
+      "cover": "covers/Tumko Bhi To Aisa Kuchh Hota.jpg"
+    },
+    {
+      "title": "Zaroori Tha",
+      "artist": "Rahat Fateh Ali Khan",
+      "file": "Zaroori Tha.mp3",
+      "cover": "covers/Zaroori Tha.jpg"
+    },
+    {
+      "title": "Agar Hum Kahen Aur Woh Muskura Den",
+      "artist": "Mohammed Rafi",
+      "file": "Agar Hum Kahen Aur Woh Muskura Den.mp3",
+      "cover": "covers/Agar Hum Kahen Aur Woh Muskura Den.jpg"
+    },
+    {
+      "title": "Bahut Jatate Ho Pyar (From Aadmi Khilona Hai)",
+      "artist": "Mohammad Aziz, Anuradha Paudwal",
+      "file": "Bahut Jatate Ho Pyar (From Aadmi Khilona Hai).mp3",
+      "cover": "covers/Bahut Jatate Ho Pyar (From Aadmi Khilona Hai).jpg"
+    },
+    {
+      "title": "Bholi Si Surat",
+      "artist": "Udit Narayan, Lata Mangeshkar",
+      "file": "Bholi Si Surat.mp3",
+      "cover": "covers/Bholi Si Surat.jpg"
+    },
+    {
+      "title": "Chura Liya Hai Tumne Jo Dil Ko",
+      "artist": "Mohammed Rafi, Asha Bhosle",
+      "file": "Chura Liya Hai Tumne Jo Dil Ko.mp3",
+      "cover": "covers/Chura Liya Hai Tumne Jo Dil Ko.jpg"
+    },
+    {
+      "title": "Dekhte Dekhte",
+      "artist": "Atif Aslam",
+      "file": "Dekhte Dekhte.mp3",
+      "cover": "covers/Dekhte Dekhte.jpg"
+    },
+    {
+      "title": "Dil Ne Yeh Kaha Hain Dil Se",
+      "artist": "Kumar Sanu, Alka Yagnik",
+      "file": "Dil Ne Yeh Kaha Hain Dil Se.mp3",
+      "cover": "covers/Dil Ne Yeh Kaha Hain Dil Se.jpg"
+    },
+    {
+      "title": "Ek Ajnabee Haseena Se",
+      "artist": "Kishore Kumar",
+      "file": "Ek Ajnabee Haseena Se.mp3",
+      "cover": "covers/Ek Ajnabee Haseena Se.jpg"
+    },
+    {
+      "title": "Ek Pardesi Mera Dil Le Gaya",
+      "artist": "Mohammed Rafi, Asha Bhosle",
+      "file": "Ek Pardesi Mera Dil Le Gaya.mp3",
+      "cover": "covers/Ek Pardesi Mera Dil Le Gaya.jpg"
+    },
+    {
+      "title": "My Dil Goes Mmmm",
+      "artist": "Shaan, Gayatri Iyer",
+      "file": "My Dil Goes Mmmm.mp3",
+      "cover": "covers/My Dil Goes Mmmm.jpg"
+    },
+    {
+      "title": "Hey Shona",
+      "artist": "Shaan, Sunidhi Chauhan",
+      "file": "Hey Shona.mp3",
+      "cover": "covers/Hey Shona.jpg"
+    },
+    {
+      "title": "Bol Na Halke Halke",
+      "artist": "Rahat Fateh Ali Khan, Mahalaxmi Iyer",
+      "file": "Bol Na Halke Halke.mp3",
+      "cover": "covers/Bol Na Halke Halke.jpg"
+    },
+    {
+      "title": "Falak Tak",
+      "artist": "Udit Narayan, Mahalaxmi Iyer",
+      "file": "Falak Tak.mp3",
+      "cover": "covers/Falak Tak.jpg"
+    },
+    {
+      "title": "Khuda Jaane",
+      "artist": "KK, Shilpa Rao",
+      "file": "Khuda Jaane.mp3",
+      "cover": "covers/Khuda Jaane.jpg"
+    },
+    {
+      "title": "Chand Sifarish",
+      "artist": "Shaan, Kailash Kher",
+      "file": "Chand Sifarish.mp3",
+      "cover": "covers/Chand Sifarish.jpg"
+    },
+    {
+      "title": "Humko Humise Chura Lo",
+      "artist": "Lata Mangeshkar, Udit Narayan",
+      "file": "Humko Humise Chura Lo.mp3",
+      "cover": "covers/Humko Humise Chura Lo.jpg"
+    },
+    {
+      "title": "Dil To Pagal Hai",
+      "artist": "Lata Mangeshkar, Udit Narayan",
+      "file": "Dil To Pagal Hai.mp3",
+      "cover": "covers/Dil To Pagal Hai.jpg"
+    },
+    {
+      "title": "O Re Piya",
+      "artist": "Rahat Fateh Ali Khan",
+      "file": "O Re Piya.mp3",
+      "cover": "covers/O Re Piya.jpg"
+    },
+    {
+      "title": "Ainvayi Ainvayi",
+      "artist": "Sunidhi Chauhan, Salim Merchant",
+      "file": "Ainvayi Ainvayi.mp3",
+      "cover": "covers/Ainvayi Ainvayi.jpg"
+    },
+    {
+      "title": "Aankhein Khuli",
+      "artist": "Lata Mangeshkar, Udit Narayan",
+      "file": "Aankhein Khuli.mp3",
+      "cover": "covers/Aankhein Khuli.jpg"
+    },
+    {
+      "title": "Crazy Kiya Re",
+      "artist": "Sunidhi Chauhan, Abhijeet Bhattacharya",
+      "file": "Crazy Kiya Re.mp3",
+      "cover": "covers/Crazy Kiya Re.jpg"
+    },
+    {
+      "title": "Jhoom Barabar Jhoom",
+      "artist": "Shankar Mahadevan, Siddharth Mahadevan",
+      "file": "Jhoom Barabar Jhoom.mp3",
+      "cover": "covers/Jhoom Barabar Jhoom.jpg"
+    },
+    {
+      "title": "Aaja Nachle",
+      "artist": "Sunidhi Chauhan",
+      "file": "Aaja Nachle.mp3",
+      "cover": "covers/Aaja Nachle.jpg"
+    },
+    {
+      "title": "Dance Pe Chance",
+      "artist": "Sunidhi Chauhan, Labh Janjua",
+      "file": "Dance Pe Chance.mp3",
+      "cover": "covers/Dance Pe Chance.jpg"
+    },
+    {
+      "title": "Oh My Darling",
+      "artist": "Sonu Nigam, Alisha Chinai",
+      "file": "Oh My Darling.mp3",
+      "cover": "covers/Oh My Darling.jpg"
+    },
+    {
+      "title": "Sharara",
+      "artist": "Sonu Nigam, Pamela Jain",
+      "file": "Sharara.mp3",
+      "cover": "covers/Sharara.jpg"
+    },
+    {
+      "title": "Dhoom Machale",
+      "artist": "Sunidhi Chauhan",
+      "file": "Dhoom Machale.mp3",
+      "cover": "covers/Dhoom Machale.jpg"
+    },
+    {
+      "title": "Kajra Re",
+      "artist": "Alisha Chinai, Shankar Mahadevan",
+      "file": "Kajra Re.mp3",
+      "cover": "covers/Kajra Re.jpg"
+    },
+    {
+      "title": "Dancing Jodi",
+      "artist": "Sukhwinder Singh, Shreya Ghoshal",
+      "file": "Dancing Jodi.mp3",
+      "cover": "covers/Dancing Jodi.jpg"
+    },
+    {
+      "title": "Haule Haule (Remix)",
+      "artist": "Sukhwinder Singh",
+      "file": "Haule Haule (Remix).mp3",
+      "cover": "covers/Haule Haule (Remix).jpg"
+    },
+    {
+      "title": "Haule Haule",
+      "artist": "Sukhwinder Singh",
+      "file": "Haule Haule.mp3",
+      "cover": "covers/Haule Haule (Remix).jpg"
+    },
+    {
+      "title": "Phir Milenge Chalte Chalte",
+      "artist": "Sonu Nigam, Shreya Ghoshal",
+      "file": "Phir Milenge Chalte Chalte.mp3",
+      "cover": "covers/Phir Milenge Chalte Chalte.jpg"
+    },
+    {
+      "title": "Tujh Mein Rab Dikhta Hai - II",
+      "artist": "Shreya Ghoshal",
+      "file": "Tujh Mein Rab Dikhta Hai - II.mp3",
+      "cover": "covers/Tujh Mein Rab Dikhta Hai - II.jpg"
+    },
+    {
+      "title": "Tujh Mein Rab Dikhta Hai",
+      "artist": "Roopkumar Rathod",
+      "file": "Tujh Mein Rab Dikhta Hai.mp3",
+      "cover": "covers/Tujh Mein Rab Dikhta Hai.jpg"
+    },
+    {
+      "title": "Bhare Naina",
+      "artist": "Vishal Dadlani, Nandini Srikar",
+      "file": "Bhare Naina.mp3",
+      "cover": "covers/Bhare Naina.jpg"
+    },
+    {
+      "title": "Chammak Challo (Remixed By Abhijit Vaghani)",
+      "artist": "Akon, Hamsika Iyer",
+      "file": "Chammak Challo (Remixed By Abhijit Vaghani).mp3",
+      "cover": "covers/Chammak Challo (Remixed By Abhijit Vaghani).jpg"
+    },
+    {
+      "title": "Comes The Light (Theme)",
+      "artist": "N/A (Instrumental)",
+      "file": "Comes The Light (Theme).mp3",
+      "cover": "covers/Comes The Light (Theme).jpg"
+    },
+    {
+      "title": "Criminal (Remix)",
+      "artist": "Akon, Vishal Dadlani",
+      "file": "Criminal (Remix).mp3",
+      "cover": "covers/Criminal (Remix).jpg"
+    },
+    {
+      "title": "Criminal",
+      "artist": "Akon, Vishal Dadlani",
+      "file": "Criminal.mp3",
+      "cover": "covers/Criminal.jpg"
+    },
+    {
+      "title": "Dildaara (Stand By Me)",
+      "artist": "Shafqat Amanat Ali",
+      "file": "Dildaara (Stand By Me).mp3",
+      "cover": "covers/Dildaara (Stand By Me).jpg"
+    },
+    {
+      "title": "I'm On (Theme)",
+      "artist": "N/A (Instrumental)",
+      "file": "I'm On (Theme).mp3",
+      "cover": "covers/I'm On (Theme).jpg"
+    },
+    {
+      "title": "Jiya Mora Ghabraaye (The Chase)",
+      "artist": "Sukhwinder Singh, Monali Thakur",
+      "file": "Jiya Mora Ghabraaye (The Chase).mp3",
+      "cover": "covers/Jiya Mora Ghabraaye (The Chase).jpg"
+    },
+    {
+      "title": "Raftaarein",
+      "artist": "Vishal Dadlani, Shekhar Ravjiani",
+      "file": "Raftaarein.mp3",
+      "cover": "covers/Raftaarein.jpg"
+    },
+    {
+      "title": "Right By Your Side",
+      "artist": "Sidhant Kapoor, Monali Thakur",
+      "file": "Right By Your Side.mp3",
+      "cover": "covers/Right By Your Side.jpg"
+    },
+    {
+      "title": "Song Of The End (Theme)",
+      "artist": "N/A (Instrumental)",
+      "file": "Song Of The End (Theme).mp3",
+      "cover": "covers/Song Of The End (Theme).jpg"
+    },
+    {
+      "title": "Aaj Ki Raat",
+      "artist": "Alisha Chinai, Sonu Nigam",
+      "file": "Aaj Ki Raat.mp3",
+      "cover": "covers/Aaj Ki Raat.jpg"
+    },
+    {
+      "title": "Aayi Nai",
+      "artist": "Vishal Dadlani, Shekhar Ravjiani",
+      "file": "Aayi Nai.mp3",
+      "cover": "covers/Aayi Nai.jpg"
+    },
+    {
+      "title": "Khoobsurat",
+      "artist": "Rahul Jain",
+      "file": "Khoobsurat.mp3",
+      "cover": "covers/Khoobsurat.jpg"
+    },
+    {
+      "title": "Tumhare Hi Rahenge Hum",
+      "artist": "Armaan Malik",
+      "file": "Tumhare Hi Rahenge Hum.mp3",
+      "cover": "covers/Tumhare Hi Rahenge Hum.jpg"
+    },
+    {
+      "title": "Thik Hai",
+      "artist": "Khesari Lal Yadav, Khushboo Tiwari KT",
+      "file": "Thik Hai.mp3",
+      "cover": "covers/Thik Hai.jpg"
+    },
+    {
+      "title": "Saj Ke Sawar Ke",
+      "artist": "Khesari Lal Yadav, Priyanka Singh",
+      "file": "Saj Ke Sawar Ke.mp3",
+      "cover": "covers/Saj Ke Sawar Ke.jpg"
+    },
+    {
+      "title": "Saiyan Ji Dilwa Mangelein",
+      "artist": "Khesari Lal Yadav, Priyanka Singh",
+      "file": "Saiyan Ji Dilwa Mangelein.mp3",
+      "cover": "covers/Saiyan Ji Dilwa Mangelein.jpg"
+    },
+    {
+      "title": "Raate Diya Butake",
+      "artist": "Khesari Lal Yadav, Indu Sonali",
+      "file": "Raate Diya Butake.mp3",
+      "cover": "covers/Raate Diya Butake.jpg"
+    },
+    {
+      "title": "Chhalakata Hamro Jawaniya",
+      "artist": "Pawan Singh, Priyanka Singh",
+      "file": "Chhalakata Hamro Jawaniya.mp3",
+      "cover": "covers/Chhalakata Hamro Jawaniya.jpg"
+    },
+    {
+      "title": "Kamariya Hila Rahi Hai",
+      "artist": "Pawan Singh, Payal Dev",
+      "file": "Kamariya Hila Rahi Hai.mp3",
+      "cover": "covers/Kamariya Hila Rahi Hai.jpg"
+    },
+    {
+      "title": "Lollipop Lagelu",
+      "artist": "Pawan Singh",
+      "file": "Lollipop Lagelu.mp3",
+      "cover": "covers/Lollipop Lagelu.jpg"
+    },
+    {
+      "title": "Palang Sagwan Ke",
+      "artist": "Khesari Lal Yadav, Priyanka Singh",
+      "file": "Palang Sagwan Ke.mp3",
+      "cover": "covers/Palang Sagwan Ke.jpg"
+    },
+    {
+      "title": "Pala Satake",
+      "artist": "Pawan Singh",
+      "file": "Pala Satake.mp3",
+      "cover": "covers/Pala Satake.jpg"
+    },
+    {
+      "title": "Aadat Se Majboor",
+      "artist": "Ranveer Singh",
+      "file": "Aadat Se Majboor.mp3",
+      "cover": "covers/Aadat Se Majboor.jpg"
+    },
+    {
+      "title": "Balma",
+      "artist": "Shreya Ghoshal, Shriram Iyer",
+      "file": "Balma.mp3",
+      "cover": "covers/Balma.jpg"
+    },
+    {
+      "title": "Beedi",
+      "artist": "Sunidhi Chauhan, Sukhwinder Singh, Clinton Cerejo",
+      "file": "Beedi.mp3",
+      "cover": "covers/Beedi.jpg"
+    },
+    {
+      "title": "Chamma Chamma",
+      "artist": "Alka Yagnik, Anu Malik, Sapna Awasthi",
+      "file": "Chamma Chamma.mp3",
+      "cover": "covers/Chamma Chamma.jpg"
+    },
+    {
+      "title": "Daaru Desi",
+      "artist": "Benny Dayal, Shalmali Kholgade",
+      "file": "Daaru Desi.mp3",
+      "cover": "covers/Daaru Desi.jpg"
+    },
+    {
+      "title": "Dilliwaali Girlfriend",
+      "artist": "Arijit Singh, Sunidhi Chauhan",
+      "file": "Dilliwaali Girlfriend.mp3",
+      "cover": "covers/Dilliwaali Girlfriend.jpg"
+    },
+    {
+      "title": "Ghagra",
+      "artist": "Rekha Bhardwaj, Vishal Dadlani",
+      "file": "Ghagra.mp3",
+      "cover": "covers/Ghagra.jpg"
+    },
+    {
+      "title": "Jiya Re",
+      "artist": "Neeti Mohan, Sofia Ashraf",
+      "file": "Jiya Re.mp3",
+      "cover": "covers/Jiya Re.jpg"
+    },
+    {
+      "title": "Lat Lag Gayee",
+      "artist": "Benny Dayal, Shalmali Kholgade",
+      "file": "Lat Lag Gayee.mp3",
+      "cover": "covers/Lat Lag Gayee.jpg"
+    },
+    {
+      "title": "Oh Girl You're Mine",
+      "artist": "Loy Mendonsa, Shankar Mahadevan, Siddharth Mahadevan",
+      "file": "Oh Girl You're Mine.mp3",
+      "cover": "covers/Oh Girl You're Mine.jpg"
+    },
+    {
+      "title": "Piya More",
+      "artist": "Mika Singh, Neeti Mohan",
+      "file": "Piya More.mp3",
+      "cover": "covers/Piya More.jpg"
+    },
+    {
+      "title": "Second Hand Jawaani",
+      "artist": "Various Artists",
+      "file": "Second Hand Jawaani.mp3",
+      "cover": "covers/Second Hand Jawaani.jpg"
+    },
+    {
+      "title": "Tinku Jiya",
+      "artist": "Various Artists",
+      "file": "Tinku Jiya.mp3",
+      "cover": "covers/Tinku Jiya.jpg"
+    },
+    {
+      "title": "Aapka Kya Hoga",
+      "artist": "Mika Singh, Sunidhi Chauhan, Sajid Khan",
+      "file": "Aapka Kya Hoga.mp3",
+      "cover": "covers/Aapka Kya Hoga.jpg"
+    },
+    {
+      "title": "Bang Bang",
+      "artist": "Benny Dayal, Neeti Mohan",
+      "file": "Bang Bang.mp3",
+      "cover": "covers/Bang Bang.jpg"
+    },
+    {
+      "title": "Besharmi Ki Height",
+      "artist": "Benny Dayal, Shalmali Kholgade",
+      "file": "Besharmi Ki Height.mp3",
+      "cover": "covers/Besharmi Ki Height.jpg"
+    },
+    {
+      "title": "Character Dheela",
+      "artist": "Neeraj Shridhar, Amrita Kak",
+      "file": "Character Dheela.mp3",
+      "cover": "covers/Character Dheela.jpg"
+    },
+    {
+      "title": "Daddy Mummy",
+      "artist": "Various Artists",
+      "file": "Daddy Mummy.mp3",
+      "cover": "covers/Daddy Mummy.jpg"
+    },
+    {
+      "title": "Ek Do Teen",
+      "artist": "Shreya Ghoshal (2.0), Alka Yagnik (Original)",
+      "file": "Ek Do Teen.mp3",
+      "cover": "covers/Ek Do Teen.jpg"
+    },
+    {
+      "title": "Halkat Jawani",
+      "artist": "Sunidhi Chauhan",
+      "file": "Halkat Jawani.mp3",
+      "cover": "covers/Halkat Jawani.jpg"
+    },
+    {
+      "title": "Kamli",
+      "artist": "Sunidhi Chauhan",
+      "file": "Kamli.mp3",
+      "cover": "covers/Kamli.jpg"
+    },
+    {
+      "title": "Lovely",
+      "artist": "Kanika Kapoor, Ravindra Upadhyay, Miraya Varma, Fateh",
+      "file": "Lovely.mp3",
+      "cover": "covers/Lovely.jpg"
+    },
+    {
+      "title": "Ooh La La",
+      "artist": "Shreya Ghoshal, Bappi Lahiri",
+      "file": "Ooh La La.mp3",
+      "cover": "covers/Ooh La La.jpg"
+    },
+    {
+      "title": "Radha",
+      "artist": "Shreya Ghoshal, Udit Narayan, Vishal Dadlani",
+      "file": "Radha.mp3",
+      "cover": "covers/Radha.jpg"
+    },
+    {
+      "title": "Sheila Ki Jawani",
+      "artist": "Sunidhi Chauhan, Vishal Dadlani",
+      "file": "Sheila Ki Jawani.mp3",
+      "cover": "covers/Sheila Ki Jawani.jpg"
+    },
+    {
+      "title": "Subha Hone Na De",
+      "artist": "Pritam, Mika Singh, Shefali Alvares",
+      "file": "Subha Hone Na De.mp3",
+      "cover": "covers/Subha Hone Na De.jpg"
+    },
+    {
+      "title": "Vele",
+      "artist": "Various Artists",
+      "file": "Vele.mp3",
+      "cover": "covers/Vele.jpg"
+    },
+    {
+      "title": "Afghan Jalebi",
+      "artist": "Asrar (Syed Asrar Shah)",
+      "file": "Afghan Jalebi.mp3",
+      "cover": "covers/Afghan Jalebi.jpg"
+    },
+    {
+      "title": "Beat Pe Booty",
+      "artist": "Sachin-Jigar, Vayu, Kanika Kapoor",
+      "file": "Beat Pe Booty.mp3",
+      "cover": "covers/Beat Pe Booty.jpg"
+    },
+    {
+      "title": "Blue Eyes",
+      "artist": "Yo Yo Honey Singh",
+      "file": "Blue Eyes.mp3",
+      "cover": "covers/Blue Eyes.jpg"
+    },
+    {
+      "title": "Chikni Chameli",
+      "artist": "Shreya Ghoshal",
+      "file": "Chikni Chameli.mp3",
+      "cover": "covers/Chikni Chameli.jpg"
+    },
+    {
+      "title": "Darling",
+      "artist": "Rekha Bhardwaj, Labh Janjua",
+      "file": "Darling.mp3",
+      "cover": "covers/Darling.jpg"
+    },
+    {
+      "title": "Fevicol Se",
+      "artist": "Mamta Sharma, Wajid",
+      "file": "Fevicol Se.mp3",
+      "cover": "covers/Fevicol Se.jpg"
+    },
+    {
+      "title": "High Heels Te Nache",
+      "artist": "Jaz Dhami, Aditi Singh Sharma, Yo Yo Honey Singh",
+      "file": "High Heels Te Nache.mp3",
+      "cover": "covers/High Heels Te Nache.jpg"
+    },
+    {
+      "title": "Kheech Meri Photo",
+      "artist": "Neeti Mohan, Akasa Singh, Darshan Raval",
+      "file": "Kheech Meri Photo.mp3",
+      "cover": "covers/Kheech Meri Photo.jpg"
+    },
+    {
+      "title": "Malang",
+      "artist": "Siddharth Mahadevan, Shilpa Rao",
+      "file": "Malang.mp3",
+      "cover": "covers/Malang.jpg"
+    },
+    {
+      "title": "Pink Lips",
+      "artist": "Various Artists",
+      "file": "Pink Lips.mp3",
+      "cover": "covers/Pink Lips.jpg"
+    },
+    {
+      "title": "Right Now Now",
+      "artist": "Various Artists",
+      "file": "Right Now Now.mp3",
+      "cover": "covers/Right Now Now.jpg"
+    },
+    {
+      "title": "The Disco Song",
+      "artist": "Benny Dayal, Nazia Hassan, Sunidhi Chauhan",
+      "file": "The Disco Song.mp3",
+      "cover": "covers/The Disco Song.jpg"
+    },
+    {
+      "title": "Baby Doll",
+      "artist": "Kanika Kapoor, Meet Bros Anjjan",
+      "file": "Baby Doll.mp3",
+      "cover": "covers/Baby Doll.jpg"
+    },
+    {
+      "title": "Bebo",
+      "artist": "Various Artists",
+      "file": "Bebo.mp3",
+      "cover": "covers/Bebo.jpg"
+    },
+    {
+      "title": "Chaar Botal Vodka",
+      "artist": "Yo Yo Honey Singh",
+      "file": "Chaar Botal Vodka.mp3",
+      "cover": "covers/Chaar Botal Vodka.jpg"
+    },
+    {
+      "title": "Chittiyaan Kalaiyaan",
+      "artist": "Kanika Kapoor, Meet Bros Anjjan",
+      "file": "Chittiyaan Kalaiyaan.mp3",
+      "cover": "covers/Chittiyaan Kalaiyaan.jpg"
+    },
+    {
+      "title": "Desi Kalakaar",
+      "artist": "Yo Yo Honey Singh",
+      "file": "Desi Kalakaar.mp3",
+      "cover": "covers/Desi Kalakaar.jpg"
+    },
+    {
+      "title": "Galat Baat Hai",
+      "artist": "Neha Kakkar, Arijit Singh",
+      "file": "Galat Baat Hai.mp3",
+      "cover": "covers/Galat Baat Hai.jpg"
+    },
+    {
+      "title": "Jhalla Wallah",
+      "artist": "Shreya Ghoshal",
+      "file": "Jhalla Wallah.mp3",
+      "cover": "covers/Jhalla Wallah.jpg"
+    },
+    {
+      "title": "Khwab Dekhe Sexy Lady",
+      "artist": "Shreya Ghoshal, Neeraj Shridhar",
+      "file": "Khwab Dekhe Sexy Lady.mp3",
+      "cover": "covers/Khwab Dekhe Sexy Lady.jpg"
+    },
+    {
+      "title": "Mera Naam Mary",
+      "artist": "Priyanka Chopra, Siddharth Mahadevan",
+      "file": "Mera Naam Mary.mp3",
+      "cover": "covers/Mera Naam Mary.jpg"
+    },
+    {
+      "title": "Pinky",
+      "artist": "Various Artists",
+      "file": "Pinky.mp3",
+      "cover": "covers/Pinky.jpg"
+    },
+    {
+      "title": "Sau Tarah Ke",
+      "artist": "Various Artists",
+      "file": "Sau Tarah Ke.mp3",
+      "cover": "covers/Sau Tarah Ke.jpg"
+    },
+    {
+      "title": "The Disco Song",
+      "artist": "Benny Dayal, Nazia Hassan, Sunidhi Chauhan",
+      "file": "The Disco Song.mp3",
+      "cover": "covers/The Disco Song.jpg"
+    }
+  ],
+  "playlists": [
+    {
+      "id": "melody-masters-duets",
+      "title": "Melody Masters: Duets",
+      "cover": "covers/Melody Masters Duets.jpg",
+      "description": "Iconic male and female vocal collaborations from different eras of Bollywood.",
+      "songs": [
+        "Say Shava Shava",
+        "Tumse Milke Dil Ka",
+        "You Are My Soniya",
+        "Woh Ladki Hai Kahan",
+        "Deewana Hai Dekho",
+        "Hum Tum",
+        "Koi Mil Gaya",
+        "Main Hoon Na",
+        "Dil Dooba",
+        "Uff Teri Adaa",
+        "Tera Naam Liya",
+        "Chura Liya Hai Tumne Jo Dil Ko",
+        "Humko Humise Chura Lo",
+        "Dil To Pagal Hai",
+        "Itni Si Baat Hain",
+        "Darkhaast"
+      ]
+    },
+    {
+      "id": "golden-melodies",
+      "title": "Golden Melodies",
+      "cover": "covers/Golden Melodies.jpg",
+      "description": "Timeless love songs and classic romantic hits (50s-70s) featuring Kishore, Rafi & Lata.",
+      "songs": [
+        "Dil Ka Bhanwar Kare Pukar",
+        "Jeena Yahan Marna Yahan",
+        "Mera Joota Hai Japani",
+        "Kisi Ki Muskurahaton Se",
+        "Likhe Jo Khat Tujhe",
+        "Mere Mehboob Qayamat Hogi",
+        "Agar Hum Kahen Aur Woh Muskura Den",
+        "Chura Liya Hai Tumne Jo Dil Ko",
+        "Ek Pardesi Mera Dil Le Gaya",
+        "Tere Bina Zindagi Se",
+        "Saawan Ke Jhoolon Ne",
+        "Mere Sapnon Ki Rani",
+        "Neele Ambar Par",
+        "Aanewala Pal Janewala Hai (From Gol Maal)",
+        "Roop Tera Mastana"
+      ]
+    },
+    {
+      "id": "bollywood-lo-fi-chill",
+      "title": "Bollywood Lo-Fi Chill",
+      "cover": "covers/Bollywood Lo-Fi Chill.jpg",
+      "description": "Modern, soulful, and unplugged tracks for a relaxed or romantic vibe.",
+      "songs": [
+        "Tum Mile",
+        "Tum Se Hi",
+        "Ye Ishq Hai",
+        "You're My Love",
+        "Abhi Kuch Dino Se",
+        "Ajab Si",
+        "Ambarsariya",
+        "Buddhu Sa Mann",
+        "Kya Mujhe Pyar Hai",
+        "Dekhte Dekhte",
+        "Zaroori Tha",
+        "Dildaara (Stand By Me)",
+        "Right By Your Side",
+        "Khoobsurat",
+        "Tumhare Hi Rahenge Hum",
+        "Kabhi Jo Baadal Barse",
+        "Bikhara"
+      ]
+    },
+    {
+      "id": "the-ultimate-party-mix",
+      "title": "The Ultimate Party Mix",
+      "cover": "covers/The Ultimate Party Mix.jpg",
+      "description": "Nonstop, upbeat Bollywood songs to get the crowd dancing! The biggest bangers.",
+      "songs": [
+        "Badtameez Dil",
+        "Dhoom Machale",
+        "Crazy Kiya Re",
+        "Ainvayi Ainvayi",
+        "Chammak Challo",
+        "Say Shava Shava",
+        "Soni De Nakhre",
+        "Dil Dooba",
+        "Tainu Leke",
+        "Criminal",
+        "Raftaarein",
+        "Aaja Nachle",
+        "Dus Bahane",
+        "Kamariya Hila Rahi Hai",
+        "Dance Pe Chance"
+      ]
+    },
+    {
+      "id": "bhojpuri-dhamaka",
+      "title": "Bhojpuri Dhamaka",
+      "cover": "covers/Bhojupuri Hits.jpg",
+      "description": "The best high-energy, contemporary Bhojpuri party tracks.",
+      "songs": [
+        "Lollipop Lagelu",
+        "Raate Diya Butake",
+        "Chhalakata Hamro Jawaniya",
+        "Saj Ke Sawar Ke",
+        "Saiyan Ji Dilwa Mangelein",
+        "Palang Sagwan Ke",
+        "Thik Hai",
+        "Pala Satake"
+      ]
+    },
+    {
+      "id": "romantic-vibes",
+      "title": "Romantic Vibes",
+      "cover": "covers/Romantic Vibes.jpg",
+      "description": "Melancholy, poetic, and classic romantic songs for a cozy, reflective mood.",
+      "songs": [
+        "Tum Mile",
+        "Chand Sifarish",
+        "Khuda Jaane",
+        "Kabhi Jo Baadal Barse",
+        "Baatein Ye Kabhi Na",
+        "Kya Mujhe Pyar Hai",
+        "Tum Se Hi",
+        "O Re Piya",
+        "Muskurane",
+        "Pal",
+        "Bol Na Halke Halke",
+        "Isq Risk",
+        "Tumse Milke Dil Ka",
+        "Phir Wohi Raat Hai Khwab Ki",
+        "Mera Jeevan Kora Kagaz",
+        "Chalte Chalte"
+      ]
+    },
+    {
+      "id": "old-superhit-songs",
+      "title": "Old Superhit Songs",
+      "cover": "covers/Old Superhit songs.jpg",
+      "description": "The most memorable chartbusters from the 80s and 90s era.",
+      "songs": [
+        "Papa Kahte Hain",
+        "Itna Na Mujhse Tu Pyar Badha",
+        "Jab Koi Baat Bigad Jaye",
+        "Mere Rang Mein Rangne Wali",
+        "Tera Naam Liya",
+        "Tujhe Dekha To",
+        "Tumko Bhi To Aisa Kuchh Hota",
+        "Dil Ne Yeh Kaha Hain Dil Se",
+        "Bahut Jatate Ho Pyar (From Aadmi Khilona Hai)",
+        "Pehli Pehli Baar Mohabbat Ki Hai",
+        "Sochenge Tumhe Pyar",
+        "Neend Churayee Meri",
+        "Tere Bina Zindagi Se"
+      ]
+    },
+    {
+      "id": "retro-dance-disco",
+      "title": "Retro Dance & Disco",
+      "cover": "covers/Retro Dance & Disco.jpg",
+      "description": "Upbeat and groovy dance floor fillers from the 70s and 80s.",
+      "songs": [
+        "Are Diwano Mujhe Pehchano (From Don)",
+        "Bachna Ae Hasinon Lo Main Aa Gaya",
+        "Khaike Paan Banaras Wala",
+        "Roop Tera Mastana",
+        "Ek Ajnabee Haseena Se",
+        "Chura Liya Hai Tumne Jo Dil Ko",
+        "Jiya Mora Ghabraaye (The Chase)"
+      ]
+    },
+    {
+      "id": "chatpata-bollywood-dhamaka",
+      "title": "Chatpata Bollywood Dhamaka",
+      "cover": "covers/Chatpata Bollywood Dhamaka.jpg",
+      "description": "The ultimate playlist for crazy dance moves, item numbers, and catchy, spicy beats.",
+      "songs": [
+        "Pink Lips",
+        "Mera Naam Mary",
+        "Pinky",
+        "Lat Lag Gayee",
+        "Sheila Ki Jawani",
+        "Right Now Now",
+        "Afghan Jalebi",
+        "Baby Doll",
+        "Beat Pe Booty",
+        "Bebo",
+        "Blue Eyes",
+        "Chaar Botal Vodka",
+        "Chittiyaan Kalaiyaan",
+        "Chamma Chamma",
+        "Beedi",
+        "Kiya Kiya",
+        "Jiya Re",
+        "Piya More",
+        "Ek Do Teen",
+        "Halkat Jawani",
+        "Kamli",
+        "Lovely",
+        "Dhoom Machale",
+        "Crazy Kiya Re",
+        "Aaja Nachle",
+        "Dance Pe Chance",
+        "Kajra Re",
+        "Darling",
+        "Desi Kalakaar",
+        "Fevicol Se",
+        "Galat Baat Hai",
+        "Ghagra",
+        "High Heels Te Nache",
+        "Jhalla Wallah",
+        "Kheech Meri Photo",
+        "Khwab Dekhe Sexy Lady",
+        "Malang",
+        "Mera Naam Mary",
+        "Pink Lips",
+        "Pinky",
+        "Right Now Now",
+        "Sau Tarah Ke",
+        "Second Hand Jawaani"
+      ]
+    },
+    {
+      "id": "girliee-bangers",
+      "title": "Girliee Bangers",
+      "cover": "covers/Girliee Bangers.jpg",
+      "description": "The most electrifying, upbeat, and peppy tracks from Bollywood's leading female singers.",
+      "songs": [
+        "Chamma Chamma",
+        "Beedi",
+        "Kiya Kiya",
+        "Jiya Re",
+        "Lat Lag Gayee",
+        "Piya More",
+        "Ek Do Teen",
+        "Halkat Jawani",
+        "Kamli",
+        "Lovely",
+        "Sheila Ki Jawani",
+        "Dhoom Machale",
+        "Crazy Kiya Re",
+        "Aaja Nachle",
+        "Dance Pe Chance",
+        "Kajra Re",
+        "Darling"
+      ]
+    },
+    {
+      "id": "wedding-faves",
+      "title": "Wedding Faves",
+      "cover": "covers/Wedding Faves.jpg",
+      "description": "Peppy and traditional hits perfect for sangeet and wedding celebrations.",
+      "songs": [
+        "Mehndi Laga Ke Rakhna",
+        "Ho Gaya Hai Tujhko To Pyar Sajna",
+        "Tujh Mein Rab Dikhta Hai",
+        "Tujh Mein Rab Dikhta Hai - II",
+        "Haule Haule",
+        "Haule Haule (Remix)",
+        "Kajra Re",
+        "Falak Tak",
+        "Sandese Aate Hai - From Border",
+        "Ranjha (From Shershaah)",
+        "Raataan Lambiyan (From Shershaah)",
+        "Aankhein Khuli",
+        "Kabhi Khushi Kabhie Gham",
+        "Bole Chudiyan",
+        "Zara Sa Jhoom Loon Main",
+        "Ghar Aaja Pardesi"
+      ]
+    },
+    {
+      "id": "the-vibe-of-kk",
+      "title": "The Vibe of KK",
+      "cover": "covers/The Vibe of KK.jpg",
+      "description": "The best of the late-90s and 2000s heartfelt pop-rock anthems from KK.",
+      "songs": [
+        "You're My Love",
+        "Ajab Si",
+        "Dus Bahane",
+        "Kya Mujhe Pyar Hai",
+        "Khuda Jaane",
+        "Tujh Mein Rab Dikhta Hai",
+        "Tujh Mein Rab Dikhta Hai - II",
+        "Dil Dhadakne Do",
+        "Isq Risk",
+        "Piya Aaye Na"
+      ]
+    },
+    {
+      "id": "the-soul-of-shreya-ghoshal",
+      "title": "The Soul of Shreya Ghoshal",
+      "cover": "covers/The Soul of Shreya Ghoshal.jpg",
+      "description": "A versatile collection of romantic, classical, and upbeat songs from Shreya Ghoshal.",
+      "songs": [
+        "Ye Ishq Hai",
+        "Bahara",
+        "Deewana Hai Dekho",
+        "Dil Dooba",
+        "Khabar Nahi",
+        "Main Hoon Na",
+        "Isq Risk",
+        "Dancing Jodi",
+        "Phir Milenge Chalte Chalte",
+        "Tujh Mein Rab Dikhta Hai - II",
+        "Bol Na Halke Halke",
+        "Bhare Naina",
+        "Radha",
+        "Ooh La La",
+        "Chikni Chameli"
+      ]
+    },
+    {
+      "id": "modern-dance-party",
+      "title": "Modern Dance Party",
+      "cover": "covers/Modern Dance Party.jpg",
+      "description": "The latest and greatest floor-fillers from the 2010s and beyond. Get ready to move!",
+      "songs": [
+        "The Disco Song",
+        "Chammak Challo (Remixed By Abhijit Vaghani)",
+        "Blue Eyes",
+        "Chaar Botal Vodka",
+        "Daaru Desi",
+        "Sau Tarah Ke",
+        "Galat Baat Hai",
+        "Jhalla Wallah",
+        "Chittiyaan Kalaiyaan",
+        "Right Now Now",
+        "Vele",
+        "Chammak Challo (Remixed By Dj A-Myth)",
+        "Desi Kalakaar",
+        "Pink Lips",
+        "High Heels Te Nache",
+        "Subha Hone Na De",
+        "Kheech Meri Photo",
+        "Baby Doll",
+        "Malang",
+        "Chammak Challo (Remixed By Dj Khushi)"
+      ]
+    },
+    {
+      "id": "arijit-s-top-10",
+      "title": "Arijit's Top 10 Romantic Hits",
+      "cover": "covers/Arijit's Top 10 Romantic Hits.jpg",
+      "description": "A collection of the most popular and soulful love songs voiced by Arijit Singh.",
+      "songs": [
+        "Tum Hi Ho",
+        "Agar Tum Saath Ho",
+        "Humdard",
+        "Hamari Adhuri Kahani",
+        "Chahun Main Ya Naa",
+        "Sawan Aaya Hai",
+        "Muskurane",
+        "Raaz Aankhein Teri",
+        "Lo Maan Liya",
+        "Shayad"
+      ]
+    },
+    {
+      "id": "classic-melodies-soft-poetic",
+      "title": "Classic Melodies: Soft & Poetic",
+      "cover": "covers/Classic Melodies Soft & Poetic.jpg",
+      "description": "Soulful, poetic, and reflective classic tracks with a focus on deep lyrics.",
+      "songs": [
+        "O Re Piya",
+        "Teri Yaad Yaad Yaad",
+        "Dilbara",
+        "Bhare Naina",
+        "Tere Liye",
+        "Main Yahaan Hoon",
+        "Yeh Hum Aa Gaye Hain Kahaan",
+        "Do Pal",
+        "Lodi",
+        "Tumse Milke Dil Ka",
+        "Mera Pyar Tera Pyar",
+        "Mera Jeevan Kora Kagaz",
+        "Chalte Chalte",
+        "Zaroori Tha",
+        "Thodi Jagah",
+        "Dekhte Dekhte"
+      ]
+    },
+    {
+      "id": "breakup-sad-songs",
+      "title": "Breakup Sad Songs",
+      "cover": "covers/Breakup Sad Songs.jpg",
+      "description": "Melancholic tracks perfect for a reflective, heartbreak, or sad mood.",
+      "songs": [
+        "Phir Mohabbat",
+        "Khamoshiyan",
+        "Main Dhoondne Ko Zamaane Mein",
+        "Mareez - E - Ishq",
+        "Uska Hi Banana",
+        "Roke Na Ruke Naina",
+        "Hum Mar Jayenge",
+        "Milne Hai Mujhse Aayi",
+        "Ambaran",
+        "Aasan Nahin Yahan",
+        "Sunn Raha Hai",
+        "Bhula Dena"
+      ]
+    },
+    {
+      "id": "nonstop-party",
+      "title": "Nonstop party",
+      "cover": "covers/Nonstop party.jpg",
+      "description": "High-energy dance tracks to get the party started.",
+      "songs": [
+        "Vele",
+        "The Disco Song",
+        "Jhoom Barabar Jhoom",
+        "Tinku Jiya",
+        "Aapka Kya Hoga",
+        "Bang Bang",
+        "Character Dheela",
+        "Sheila Ki Jawani",
+        "Subha Hone Na De",
+        "Besharmi Ki Height",
+        "Crazy Kiya Re",
+        "Aaja Nachle",
+        "Dance Pe Chance",
+        "Kajra Re",
+        "Darling",
+        "Desi Kalakaar",
+        "Fevicol Se",
+        "Galat Baat Hai",
+        "Ghagra",
+        "High Heels Te Nache",
+        "Daddy Mummy",
+        "Ek Do Teen",
+        "Halkat Jawani",
+        "Kamli",
+        "Lovely",
+        "Dhoom Machale",
+        "Jhalla Wallah",
+        "Kheech Meri Photo",
+        "Khwab Dekhe Sexy Lady",
+        "Malang",
+        "Mera Naam Mary",
+        "Pink Lips",
+        "Pinky",
+        "Right Now Now",
+        "Sau Tarah Ke"
+      ]
+    },
+    {
+      "id": "road-trip-jams",
+      "title": "Road Trip Jams",
+      "cover": "covers/Road Trip Jams.jpg",
+      "description": "Fun, energetic, and catchy songs perfect for a long drive with friends.",
+      "songs": [
+        "Aao Milo Chalo",
+        "Chiggy Wiggy",
+        "Deewana Hai Dekho",
+        "Dil Dhadakne Do",
+        "Jaane Kyun (From Dostana)",
+        "Jab Mila Tu",
+        "Khabar Nahi",
+        "My Dil Goes Mmmm",
+        "Hey Shona",
+        "Aayi Nai",
+        "Uff Teri Adaa",
+        "Kiya Kiya",
+        "Pappu Can't Dance",
+        "Phir Milenge Chalte Chalte",
+        "Mere Brother Ki Dulhan",
+        "Tum Mile",
+        "Chal Ghar Chalen",
+        "Chal Wahan Jaate Hain"
+      ]
+    },
+    {
+      "id": "college-life-friendship",
+      "title": "90s-2000s College Life",
+      "cover": "covers/90s-2000s College Life.jpg",
+      "description": "Songs about friendship, youthful fun, and the lighthearted side of romance.",
+      "songs": [
+        "Mere Brother Ki Dulhan",
+        "Aankhein Khuli",
+        "Kabhi Kabhi Aditi",
+        "Pappu Can't Dance",
+        "Tumse Milke Dil Ka",
+        "Koi Mil Gaya",
+        "You Are My Soniya",
+        "Dil Dhadakne Do",
+        "Woh Ladki Hai Kahan",
+        "Jaane Kyun (From Dostana)",
+        "Jab Mila Tu",
+        "Hum Tum",
+        "Bholi Si Surat"
+      ]
+    },
+    {
+      "id": "high-octane-movie-scores",
+      "title": "High-Octane Movie Scores",
+      "cover": "covers/Action & Thrill Tracks.jpg",
+      "description": "High-energy, dramatic, and epic tracks for suspense and high-speed moments.",
+      "songs": [
+        "Criminal",
+        "Criminal (Remix)",
+        "Raftaarein",
+        "Dhoom Machale",
+        "Crazy Kiya Re",
+        "Jiya Mora Ghabraaye (The Chase)",
+        "Are Diwano Mujhe Pehchano (From Don)"
+      ]
+    },
+    {
+      "id": "romantic-slow-jams",
+      "title": "Romantic Slow Jams",
+      "cover": "covers/Romantic Slow Jams.jpg",
+      "description": "Slow, sensual, and intimate romantic songs for a date night or a cozy evening.",
+      "songs": [
+        "Ijazat",
+        "Ishq Mubarak",
+        "Dil Ko Maine Di Kasam",
+        "Girl I Need You",
+        "Aashiqui 2 Mashup",
+        "Baatein Ye Kabhi Na",
+        "Chal Ghar Chalen",
+        "Darkhaast",
+        "Salamat",
+        "Suno Na Sangemarmar",
+        "Tum Hi Ho",
+        "Chahun Main Ya Naa",
+        "Agar Tum Saath Ho"
+      ]
+    },
+    {
+      "id": "90s-kids-replay",
+      "title": "90s Kids Replay",
+      "cover": "covers/90s Kids Replay.jpg",
+      "description": "Nostalgic hits that defined the late 90s & early 2000s Bollywood.",
+      "songs": [
+        "Woh Ladki Hai Kahan",
+        "You Are My Soniya",
+        "Tumhe Jo Maine Dekha",
+        "Koi Mil Gaya",
+        "Maahi Ve",
+        "Main Hoon Na",
+        "Hum Tum",
+        "Bholi Si Surat",
+        "Dupatta Tera Nau Rang Da",
+        "Aankhein Khuli",
+        "Dil To Pagal Hai",
+        "Humko Humise Chura Lo",
+        "Oh My Darling",
+        "Sharara",
+        "Suraj Hua Maddham",
+        "Yeh Ladka Hai Allah"
+      ]
+    },
+    {
+      "id": "acoustic-unplugged",
+      "title": "Acoustic & Unplugged",
+      "cover": "covers/Acoustic & Unplugged.jpg",
+      "description": "Minimalist, soothing, and raw vocal tracks for a peaceful mood.",
+      "songs": [
+        "Ranjha (From Shershaah)",
+        "Dekhte Dekhte",
+        "O Re Piya",
+        "Bol Na Halke Halke",
+        "Chalte Chalte",
+        "Mera Jeevan Kora Kagaz",
+        "Zaroori Tha",
+        "Thodi Jagah",
+        "Pal",
+        "Muskurane"
+      ]
+    }
+  ],
+  "artists": [
+    {
+      "id": "arijit-singh",
+      "name": "Arijit Singh",
+      "cover": "covers/Arijit Singh.jpg",
+      "songs": [
+        "Milne Hai Mujhse Aayi",
+        "Aasan Nahin Yahan",
+        "Chahun Main Ya Naa",
+        "Hum Mar Jayenge",
+        "Tum Hi Ho",
+        "Aashiqui 2 Mashup",
+        "Agar Tum Saath Ho",
+        "Ambaran",
+        "Baatein Ye Kabhi Na",
+        "Bikhara",
+        "Chal Ghar Chalen",
+        "Chal Wahan Jaate Hain",
+        "Darkhaast",
+        "Dil Ko Maine Di Kasam",
+        "Girl I Need You",
+        "Hamari Adhuri Kahani",
+        "Humdard",
+        "Ijazat",
+        "Ishq Mubarak",
+        "Itni Si Baat Hain",
+        "Kabhi Jo Baadal Barse",
+        "Khamoshiyan",
+        "Lo Maan Liya",
+        "Main Dhoondne Ko Zamaane Mein",
+        "Mareez - E - Ishq",
+        "Mera Pyar Tera Pyar",
+        "Milne Hai Mujhse Aayi",
+        "Muskurane",
+        "Pal",
+        "Phir Mohabbat",
+        "Raaz Aankhein Teri",
+        "Roke Na Ruke Naina",
+        "Salamat",
+        "Sawan Aaya Hai",
+        "Shayad",
+        "Suno Na Sangemarmar",
+        "Thodi Jagah",
+        "Tum Hi Ho",
+        "Uska Hi Banana"
+      ]
+    },
+    {
+      "id": "kishore-kumar",
+      "name": "Kishore Kumar",
+      "cover": "covers/Kishore Kumar.jpg",
+      "songs": [
+        "Aanewala Pal Janewala Hai (From Gol Maal)",
+        "Are Diwano Mujhe Pehchano (From Don)",
+        "Bachna Ae Hasinon Lo Main Aa Gaya",
+        "Chalte Chalte",
+        "Khaike Paan Banaras Wala",
+        "Mera Jeevan Kora Kagaz",
+        "Mere Sapnon Ki Rani",
+        "Neele Ambar Par",
+        "Roop Tera Mastana",
+        "Tere Bina Zindagi Se",
+        "Phir Wohi Raat Hai Khwab Ki",
+        "Ek Ajnabee Haseena Se"
+      ]
+    },
+    {
+      "id": "sonu-nigam",
+      "name": "Sonu Nigam",
+      "cover": "covers/Sonu Nigam.jpg",
+      "songs": [
+        "Do Pal",
+        "Tainu Leke",
+        "Tumse Milke Dil Ka",
+        "You Are My Soniya",
+        "Deewana Hai Dekho",
+        "Bole Chudiyan",
+        "Dil Dooba",
+        "Dupatta Tera Nau Rang Da",
+        "Main Hoon Na",
+        "Suraj Hua Maddham",
+        "Sandese Aate Hai - From Border",
+        "Oh My Darling",
+        "Sharara",
+        "Phir Milenge Chalte Chalte",
+        "Aaj Ki Raat"
+      ]
+    },
+    {
+      "id": "shreya-ghoshal",
+      "name": "Shreya Ghoshal",
+      "cover": "covers/Shreya Ghoshal.jpg",
+      "songs": [
+        "Ye Ishq Hai",
+        "Bahara",
+        "Deewana Hai Dekho",
+        "Dil Dooba",
+        "Khabar Nahi",
+        "Main Hoon Na",
+        "Isq Risk",
+        "Dancing Jodi",
+        "Phir Milenge Chalte Chalte",
+        "Tujh Mein Rab Dikhta Hai - II",
+        "Aashiqui 2 Mashup"
+      ]
+    },
+    {
+      "id": "udit-narayan",
+      "name": "Udit Narayan",
+      "cover": "covers/Udit Narayan.jpg",
+      "songs": [
+        "Papa Kahte Hain",
+        "Main Yahaan Hoon",
+        "Aao Milo Chalo",
+        "Aisa Des Hai Mera",
+        "Bole Chudiyan",
+        "Koi Mil Gaya",
+        "Lodi",
+        "Maahi Ve",
+        "RukJa O Dil Deewane",
+        "Yeh Hum Aa Gaye Hain Kahaan",
+        "Ho Gaya Hai Tujhko To Pyar Sajna",
+        "Mehndi Laga Ke Rakhna",
+        "Bholi Si Surat",
+        "Falak Tak",
+        "Humko Humise Chura Lo",
+        "Dil To Pagal Hai",
+        "Aankhein Khuli",
+        "Yeh Ladka Hai Allah"
+      ]
+    },
+    {
+      "id": "lata-mangeshkar",
+      "name": "Lata Mangeshkar",
+      "cover": "covers/Lata Mangeshkar.jpg",
+      "songs": [
+        "Tere Bina Zindagi Se",
+        "Tere Liye",
+        "Yeh Hum Aa Gaye Hain Kahaan",
+        "Ho Gaya Hai Tujhko To Pyar Sajna",
+        "Itna Na Mujhse Tu Pyar Badha",
+        "Mehndi Laga Ke Rakhna",
+        "Saawan Ke Jhoolon Ne",
+        "Aisa Des Hai Mera",
+        "Lodi",
+        "Kabhi Khushi Kabhie Gham",
+        "Tujhe Dekha To",
+        "Bholi Si Surat",
+        "Mere Khwabon Mein",
+        "Do Pal",
+        "Humko Humise Chura Lo",
+        "Dil To Pagal Hai",
+        "Aankhein Khuli"
+      ]
+    },
+    {
+      "id": "sunidhi-chauhan",
+      "name": "Sunidhi Chauhan",
+      "cover": "covers/Sunidhi Chauhan.jpg",
+      "songs": [
+        "Darkhaast",
+        "Tumhe Jo Maine Dekha",
+        "Kiya Kiya",
+        "Hey Shona",
+        "Ainvayi Ainvayi",
+        "Crazy Kiya Re",
+        "Aaja Nachle",
+        "Dance Pe Chance",
+        "Dhoom Machale"
+      ]
+    },
+    {
+      "id": "alka-yagnik",
+      "name": "Alka Yagnik",
+      "cover": "covers/Alka Yagnik.jpg",
+      "songs": [
+        "Say Shava Shava",
+        "Tumse Milke Dil Ka",
+        "Uff Teri Adaa",
+        "Yeh Ladka Hai Allah",
+        "You Are My Soniya",
+        "Hum Tum",
+        "Koi Mil Gaya",
+        "Bole Chudiyan",
+        "Neend Churayee Meri",
+        "Pehli Pehli Baar Mohabbat Ki Hai",
+        "Suraj Hua Maddham",
+        "Tumko Bhi To Aisa Kuchh Hota",
+        "Dil Ne Yeh Kaha Hain Dil Se",
+        "Agar Tum Saath Ho"
+      ]
+    },
+    {
+      "id": "vishal-dadlani",
+      "name": "Vishal Dadlani",
+      "cover": "covers/Vishal Dadlani.jpg",
+      "songs": [
+        "Jaane Kyun (From Dostana)",
+        "Jab Mila Tu",
+        "Khabar Nahi",
+        "Bhare Naina",
+        "Criminal (Remix)",
+        "Criminal",
+        "Raftaarein",
+        "Aayi Nai"
+      ]
+    },
+    {
+      "id": "mohammed-rafi",
+      "name": "Mohammed Rafi",
+      "cover": "covers/Mohammed Rafi.jpg",
+      "songs": [
+        "Dil Ka Bhanwar Kare Pukar",
+        "Likhe Jo Khat Tujhe",
+        "Mere Mehboob Qayamat Hogi",
+        "Saawan Ke Jhoolon Ne",
+        "Agar Hum Kahen Aur Woh Muskura Den",
+        "Chura Liya Hai Tumne Jo Dil Ko",
+        "Ek Pardesi Mera Dil Le Gaya"
+      ]
+    },
+    {
+      "id": "kumar-sanu",
+      "name": "Kumar Sanu",
+      "cover": "covers/Kumar Sanu.jpg",
+      "songs": [
+        "Jab Koi Baat Bigad Jaye",
+        "Neend Churayee Meri",
+        "Pehli Pehli Baar Mohabbat Ki Hai",
+        "Sochenge Tumhe Pyar",
+        "Tujhe Dekha To",
+        "Tumko Bhi To Aisa Kuchh Hota",
+        "Dil Ne Yeh Kaha Hain Dil Se"
+      ]
+    },
+    {
+      "id": "shaan",
+      "name": "Shaan",
+      "cover": "covers/Shaan.jpg",
+      "songs": [
+        "Woh Ladki Hai Kahan",
+        "Aao Milo Chalo",
+        "Dus Bahane",
+        "Kiya Kiya",
+        "My Dil Goes Mmmm",
+        "Hey Shona",
+        "Chand Sifarish"
+      ]
+    },
+    {
+      "id": "kk",
+      "name": "KK",
+      "cover": "covers/KK.jpg",
+      "songs": [
+        "You're My Love",
+        "Ajab Si",
+        "Dus Bahane",
+        "Kya Mujhe Pyar Hai",
+        "Mere Brother Ki Dulhan",
+        "Khuda Jaane",
+        "Piya Aaye Na",
+        "Aashiqui 2 Mashup"
+      ]
+    },
+    {
+      "id": "akon",
+      "name": "Akon",
+      "cover": "covers/Akon.jpg",
+      "songs": [
+        "Chammak Challo (Remixed By Abhijit Vaghani)",
+        "Chammak Challo (Remixed By Dj A-Myth)",
+        "Chammak Challo (Remixed By Dj Khushi)",
+        "Chammak Challo",
+        "Criminal (Remix)",
+        "Criminal"
+      ]
+    },
+    {
+      "id": "khesari-lal-yadav",
+      "name": "Khesari Lal Yadav",
+      "cover": "covers/Khesari Lal Yadav.jpg",
+      "songs": [
+        "Thik Hai",
+        "Saj Ke Sawar Ke",
+        "Saiyan Ji Dilwa Mangelein",
+        "Raate Diya Butake",
+        "Palang Sagwan Ke"
+      ]
+    },
+    {
+      "id": "rahat-fateh-ali-khan",
+      "name": "Rahat Fateh Ali Khan",
+      "cover": "covers/Rahat Fateh Ali Khan.jpg",
+      "songs": [
+        "Isq Risk",
+        "Zaroori Tha",
+        "Bol Na Halke Halke",
+        "O Re Piya"
+      ]
+    },
+    {
+      "id": "pawan-singh",
+      "name": "Pawan Singh",
+      "cover": "covers/Pawan Singh.jpg",
+      "songs": [
+        "Chhalakata Hamro Jawaniya",
+        "Kamariya Hila Rahi Hai",
+        "Lollipop Lagelu",
+        "Pala Satake"
+      ]
+    },
+    {
+      "id": "sukhwinder-singh",
+      "name": "Sukhwinder Singh",
+      "cover": "covers/Sukhwinder Singh.jpg",
+      "songs": [
+        "Haule Haule",
+        "Pappu Can't Dance",
+        "Dancing Jodi",
+        "Haule Haule (Remix)",
+        "Jiya Mora Ghabraaye (The Chase)"
+      ]
+    }
+  ],
+  "albums": [
+    {
+      "id": "AASHIQI2OST",
+      "album_title": "Aashiqui 2",
+      "description": "The chart-topping soundtrack for the 2013 Indian Hindi-language romantic musical drama film, 'Aashiqui 2'. Composed by Mithoon, Ankit Tiwari, and Jeet Gannguli, this album is a modern classic in Bollywood romantic music, featuring some of the biggest hit songs of the decade, notably 'Tum Hi Ho' and 'Sunn Raha Hai'. The album's emotional depth and melodic compositions were instrumental in the film's success.",
+      "cover": "covers/Aashiqui 2.jpg",
+      "songs": [
+        "Tum Hi Ho",
+        "Sunn Raha Hai",
+        "Chahun Main Ya Naa",
+        "Hum Mar Jayenge",
+        "Meri Aashiqui",
+        "Piya Aaye Na",
+        "Aasan Nahin Yahan",
+        "Bhula Dena",
+        "Milne Hai Mujhse Aayi"
+      ]
+    },
+    {
+      "id": "RNBDJ-OST-2008",
+      "album_title": "Rab Ne Bana Di Jodi",
+      "description": "The soundtrack for the 2008 romantic comedy film, known for its mix of sentimental ballads and energetic dance tracks, including the popular 'Haule Haule'.",
+      "cover": "covers/Dance Pe Chance.jpg",
+      "songs": [
+        "Tujh Mein Rab Dikhta Hai",
+        "Haule Haule",
+        "Dance Pe Chance",
+        "Phir Milenge Chalte Chalte",
+        "Tujh Mein Rab Dikhta Hai - II",
+        "Dancing Jodi",
+        "Haule Haule (Remix)"
+      ]
+    },
+    {
+      "id": "RA1-OST-2011",
+      "album_title": "Ra-One",
+      "description": "The soundtrack for the 2011 science-fiction superhero film starring Shah Rukh Khan. The album is known for its high production quality, electronic elements, and the hit song 'Chammak Challo'.",
+      "cover": "covers/Chammak Challo.jpg",
+      "songs": [
+        "Chammak Challo",
+        "Criminal",
+        "Bhare Naina",
+        "Dildaara (Stand By Me)",
+        "Raftaarein",
+        "Jiya Mora Ghabraaye (The Chase)",
+        "Right By Your Side",
+        "Chammak Challo (Remix by Abhijit Vaghani)",
+        "Comes the Light (Theme)",
+        "I'm On (Theme)",
+        "Song of the End (Theme)",
+        "Chammak Challo (Remix by Dj Khushi)",
+        "Criminal (Remix by Dj a-Myth)",
+        "Chammak Challo (International Version)",
+        "Chammak Challo (Remix by Dj a-Myth)"
+      ]
+    },
+    {
+      "id": "VZ-OST-2004",
+      "album_title": "Veer-Zaara",
+      "description": "The acclaimed soundtrack for the 2004 romantic drama film. The music was composed by the late Madan Mohan, with lyrics by Javed Akhtar, and features a timeless collection of Punjabi and romantic melodies.",
+      "cover": "covers/Veer Zaara.jpg",
+      "songs": [
+        "Tere Liye",
+        "Main Yahaan Hoon",
+        "Aisa Des Hai Mera",
+        "Yeh Hum Aa Gaye Hain Kahaan",
+        "Do Pal",
+        "Lodi"
+      ]
+    },
+    {
+      "id": "K3G-OST-2001",
+      "album_title": "Kabhi Khushi Kabhie Gham",
+      "description": "The best-selling album for the 2001 family drama film. It blends traditional Indian sounds with modern pop and dance music, featuring epic ballads and popular dance numbers.",
+      "cover": "covers/Kabhi Khushi Kabhi Gham.jpg",
+      "songs": [
+        "Kabhi Khushi Kabhi Gham",
+        "Bole Chudiyan",
+        "You Are My Soniya",
+        "Suraj Hua Maddham",
+        "Say Shava Shava",
+        "Yeh Ladka Hai Allah",
+        "Deewana Hai Dekho"
+      ]
+    },
+    {
+      "id": "DDLJ-OST-1995",
+      "album_title": "Dilwale Dulhania Le Jayenge",
+      "description": "The soundtrack from one of Bollywood's most iconic and longest-running romantic films. It features classic Jatin-Lalit compositions and memorable love songs.",
+      "cover": "covers/Dilwale Dulhania Le Jayenge.jpg",
+      "songs": [
+        "Tujhe Dekha To",
+        "RukJa O Dil Deewane",
+        "Ghar Aaja Pardesi",
+        "Mere Khwabon Mein",
+        "Zara Sa Jhoom Loon Main",
+        "Tujhe Dekha Toh",
+        "Mehndi Laga Ke Rakhna",
+        "Ruk Ja O Dil Deewane",
+        "Ho Gaya Hai Tujhko To Pyar Sajna"
+      ]
+    }
+  ],
+  "radios": [
+    {
+      "title": "Lata Mangeshkar Radio",
+      "description": "A collection of hits featuring the legendary vocalist, Lata Mangeshkar.",
+      "cover": "covers/Lata Mangeshkar Radio.jpg",
+      "songs": [
+        "Mehndi Laga Ke Rakhna",
+        "Aankhein Khuli",
+        "Tujhe Dekha To",
+        "Yeh Hum Aa Gaye Hain Kahaan",
+        "Lodi",
+        "Tere Liye",
+        "Maahi Ve",
+        "Mere Khwabon Mein",
+        "Saawan Ke Jhoolon Ne",
+        "Humko Humise Chura Lo",
+        "Itna Na Mujhse Tu Pyar Badha",
+        "Aisa Des Hai Mera",
+        "Kabhi Khushi Kabhie Gham",
+        "Do Pal",
+        "Bholi Si Surat",
+        "Dil To Pagal Hai",
+        "Tere Bina Zindagi Se"
+      ]
+    },
+    {
+      "title": "Udit Narayan Radio",
+      "description": "The best romantic and energetic tracks sung by Udit Narayan.",
+      "cover": "covers/Udit Narayan Radio.jpg",
+      "songs": [
+        "Aisa Des Hai Mera",
+        "Falak Tak",
+        "Papa Kahte Hain",
+        "Lodi",
+        "Bholi Si Surat",
+        "Yeh Ladka Hai Allah",
+        "Main Yahaan Hoon",
+        "You Are My Soniya",
+        "Koi Mil Gaya",
+        "Ho Gaya Hai Tujhko To Pyar Sajna",
+        "RukJa O Dil Deewane",
+        "Aankhein Khuli",
+        "Aao Milo Chalo",
+        "Bole Chudiyan",
+        "Radha",
+        "Mehndi Laga Ke Rakhna",
+        "Maahi Ve",
+        "Dil To Pagal Hai",
+        "Humko Humise Chura Lo",
+        "Yeh Hum Aa Gaye Hain Kahaan"
+      ]
+    },
+    {
+      "title": "Arijit Singh Radio",
+      "description": "A playlist of popular hits from the contemporary star, Arijit Singh.",
+      "cover": "covers/Arijit Singh Radio.jpg",
+      "songs": [
+        "Muskurane",
+        "Dil Ko Maine Di Kasam",
+        "Galat Baat Hai",
+        "Chal Ghar Chalen",
+        "Milne Hai Mujhse Aayi",
+        "Ijazat",
+        "Chal Wahan Jaate Hain",
+        "Ambaran",
+        "Lo Maan Liya",
+        "Tum Hi Ho",
+        "Roke Na Ruke Naina",
+        "Aashiqui 2 Mashup",
+        "Mareez - E - Ishq",
+        "Suno Na Sangemarmar",
+        "Hamari Adhuri Kahani",
+        "Khamoshiyan",
+        "Thodi Jagah",
+        "Shayad",
+        "Phir Mohabbat",
+        "Raaz Aankhein Teri",
+        "Aasan Nahin Yahan",
+        "Mera Pyar Tera Pyar",
+        "Sawan Aaya Hai",
+        "Agar Tum Saath Ho",
+        "Pal",
+        "Milne Hai Mujhse Aayi",
+        "Dilliwaali Girlfriend",
+        "Baatein Ye Kabhi Na",
+        "Humdard",
+        "Itni Si Baat Hain",
+        "Bikhara",
+        "Kabhi Jo Baadal Barse",
+        "Salamat",
+        "Chahun Main Ya Naa",
+        "Hum Mar Jayenge",
+        "Tum Hi Ho",
+        "Darkhaast",
+        "Girl I Need You",
+        "Ishq Mubarak",
+        "Main Dhoondne Ko Zamaane Mein",
+        "Uska Hi Banana"
+      ]
+    },
+    {
+      "title": "Alka Yagnik Radio",
+      "description": "A playlist of melodious tracks by the iconic playback singer, Alka Yagnik.",
+      "cover": "covers/Alka Yagnik Radio.jpg",
+      "songs": [
+        "Hum Tum",
+        "Say Shava Shava",
+        "Chamma Chamma",
+        "Tumko Bhi To Aisa Kuchh Hota",
+        "Yeh Ladka Hai Allah",
+        "Pehli Pehli Baar Mohabbat Ki Hai",
+        "Koi Mil Gaya",
+        "Agar Tum Saath Ho",
+        "Suraj Hua Maddham",
+        "Dil Ne Yeh Kaha Hain Dil Se",
+        "Neend Churayee Meri",
+        "Bole Chudiyan",
+        "You Are My Soniya",
+        "Uff Teri Adaa",
+        "Ek Do Teen",
+        "Tumse Milke Dil Ka"
+      ]
+    },
+    {
+      "title": "KK Radio",
+      "description": "A playlist dedicated to the soulful voice of Krishnakumar Kunnath (KK).",
+      "cover": "covers/KK Radio.jpg",
+      "songs": [
+        "Khuda Jaane",
+        "Ajab Si",
+        "Aashiqui 2 Mashup",
+        "Dus Bahane",
+        "Mere Brother Ki Dulhan",
+        "Piya Aaye Na",
+        "You're My Love",
+        "Kya Mujhe Pyar Hai"
+      ]
+    },
+    {
+      "title": "Kishore Kumar Radio",
+      "description": "Timeless classics and melodies featuring the versatile playback singer, Kishore Kumar.",
+      "cover": "covers/Kishore Kumar Radio.jpg",
+      "songs": [
+        "Phir Wohi Raat Hai Khwab Ki",
+        "Tere Bina Zindagi Se",
+        "Bachna Ae Hasinon Lo Main Aa Gaya",
+        "Roop Tera Mastana",
+        "Neele Ambar Par",
+        "Khaike Paan Banaras Wala",
+        "Mera Jeevan Kora Kagaz",
+        "Ek Ajnabee Haseena Se",
+        "Chalte Chalte",
+        "Aanewala Pal Janewala Hai (From Gol Maal)",
+        "Mere Sapnon Ki Rani",
+        "Are Diwano Mujhe Pehchano (From Don)"
+      ]
+    },
+    {
+      "title": "Shreya Ghoshal Radio",
+      "description": "A collection of beautiful and versatile songs by Shreya Ghoshal.",
+      "cover": "covers/Shreya Ghoshal Radio.jpg",
+      "songs": [
+        "Jhalla Wallah",
+        "Khabar Nahi",
+        "Radha",
+        "Dil Dooba",
+        "Ghagra",
+        "Chikni Chameli",
+        "Isq Risk",
+        "Main Hoon Na",
+        "Khwab Dekhe Sexy Lady",
+        "Ek Do Teen",
+        "Ooh La La",
+        "Aashiqui 2 Mashup",
+        "Dil Dooba",
+        "Ye Ishq Hai",
+        "Deewana Hai Dekho",
+        "Bahara",
+        "Phir Milenge Chalte Chalte",
+        "Balma",
+        "Tujh Mein Rab Dikhta Hai - II"
+      ]
+    },
+    {
+      "title": "Sonu Nigam Radio",
+      "description": "A diverse collection of chartbusters and melodious songs by Sonu Nigam.",
+      "cover": "covers/Sonu Nigam Radio.jpg",
+      "songs": [
+        "Say Shava Shava",
+        "Aashiqui 2 Mashup",
+        "Tumse Milke Dil Ka",
+        "Sandese Aate Hai - From Border",
+        "Deewana Hai Dekho",
+        "Do Pal",
+        "Phir Milenge Chalte Chalte",
+        "You Are My Soniya",
+        "Main Hoon Na",
+        "Bole Chudiyan",
+        "Suraj Hua Maddham",
+        "Oh My Darling",
+        "Dil Dooba",
+        "Sharara",
+        "Aaj Ki Raat"
+      ]
+    }
+  ]
+}

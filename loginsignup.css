@@ -1,0 +1,62 @@
+/* Spotify Style Theme */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #121212;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #181818;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.6);
+  text-align: center;
+  width: 350px;
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #1DB954; /* Spotify Green */
+}
+
+input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 6px;
+  background: #282828;
+  color: white;
+}
+
+button {
+  width: 95%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #1DB954;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1ed760;
+}
+
+a {
+  color: #1DB954;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

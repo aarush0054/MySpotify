@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify - Web Player: Music for everyone</title>
+  <link rel="shortcut icon" href="https://open.spotify.com/favicon.ico" type="image/x-icon">
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="utility.css" />
+  <script src="https://kit.fontawesome.com/e670458382.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <div class="nav flex">
+    <!--If there would be nav_flex , then it is considered as a single class name . but here it is nav flex which means it contain another class ie flex which has the css property as .flex-->
+
+    <div class="nav_left">
+      <div class="logo" onclick="window.location.href='index.html'">
+        <img class="invert" src="logo.svg" alt="" />
+      </div>
+    </div>
+    <div class="middle_nav flex">
+      <div class="home" onclick="window.location.href='index.html'">
+        <img src="home.svg" alt="" />
+      </div>
+      <div class="searchbar-wrap">
+        <div class="searchbar">
+          <img src="search.svg" alt="" />
+          <input type="text" placeholder="What do you want to play ?" />
+        </div>
+      </div>
+    </div>
+
+    <!--here class invert is as css property of .invert.  
+            instead of this we can use normal method also -
+            Html-
+            <div class="logo">
+                <img src="logo.svg" alt="" /> 
+            </div> 
+            
+            Css
+            .logo img {
+                filter: invert (1);
+            }     -->
+
+    <div class="nav_right flex">
+      <div class="premium-support-download">
+        <a href="https://www.spotify.com/in-en/premium/">Premium</a>
+        <a href="https://support.spotify.com/in-en/">Support</a>
+        <a href="https://www.spotify.com/in-en/download/windows/">Download</a>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="buttons flex">
+        <button class="signupbtn" onclick="window.location.href='signup.html'">
+          <a>Sign up</a>
+        </button>
+        <button class="loginbtn" onclick="window.location.href='login.html'">
+          Log in
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container flex">
+    <div class="container-left">
+      <div class="library">
+        <div class="your-library">
+          <h4>Your Library</h4>
+        </div>
+        <div class="songList">
+          <ul>
+            <!-- json + JS -->
+            <div class="playlist-podcast flex">
+              <div class="create_playlist">
+                <h4>Create your first playlist</h4>
+                <p>It's easy, we'll help you</p>
+                <button>Create playlist</button>
+              </div>
+              <div class="podcast">
+                <h4>Let's find some podcasts to follow</h4>
+                <p>We'll keep you updated on new episodes</p>
+                <button>Browse podcasts</button>
+              </div>
+            </div>
+            <div class="footer">
+              <div class="footer-block">
+                <a href="https://www.spotify.com/in-en/legal/">Legal</a>
+                <a href="https://www.spotify.com/in-en/safetyandprivacy/">Safety & Privacy</a>
+                <a href="https://www.spotify.com/in-en/legal/privacy-policy/">Privacy Policy</a>
+                <a href="https://www.spotify.com/in-en/legal/cookies-policy/">Cookies</a>
+                <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">About Ads</a>
+                <a href="https://www.spotify.com/in-en/accessibility/">Accessibility</a>
+              </div>
+              <div class="footer-btn">
+                <button class="cookiesbtn">Cookies</button>
+                <button class="language-btn" img>
+                  <img src="language_icon.svg" alt="Language Icon" /> English
+                </button>
+              </div>
+            </div>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-right">
+      <div class="block1">
+        <div class="songs">
+          <h2>Spotify playlists</h2>
+        </div>
+        <div class="playlist-scroll-container">
+          <button class="scroll-btn left" id="playlistLeft">&#8249;</button>
+          <div class="playlist-cards">
+            <!-- json + JS -->
+          </div>
+          <button class="scroll-btn right" id="playlistRight">&#8250;</button>
+        </div>
+      </div>
+      <div class="block2">
+        <div class="singers">
+          <h2>Popular artists</h2>
+        </div>
+        <div class="artist-scroll-container">
+          <button class="artist-scroll-btn left" id="artistLeft">
+            &#8249;
+          </button>
+          <div class="artist-cards">
+            <!-- json + JS -->
+          </div>
+          <button class="artist-scroll-btn right" id="artistRight">
+            &#8250;
+          </button>
+        </div>
+      </div>
+
+      <div class="block3">
+        <div class="albums">
+          <h2>Albums featuring songs you love</h2>
+        </div>
+        <div class="album-scroll-container">
+          <button class="scroll-btn left" id="albumLeft">&#8249;</button>
+          <div class="album-cards">
+            <!-- json + JS -->
+          </div>
+          <button class="scroll-btn right" id="albumRight">&#8250;</button>
+        </div>
+      </div>
+      <div class="block4">
+        <div class="radios">
+          <h2>Radio stations</h2>
+        </div>
+        <div class="radio-scroll-container">
+          <button class="scroll-btn left" id="radioLeft">&#8249;</button>
+          <div class="radio-cards">
+            <!-- json + JS -->
+          </div>
+          <button class="scroll-btn right" id="radioRight">&#8250;</button>
+        </div>
+      </div>
+
+      <div class="footer-container">
+        <div class="footer-right">
+          <!-- Top line -->
+          <div class="footer-top-line"></div>
+
+          <div class="footer-columns">
+            <div class="footer-col">
+              <h4>Company</h4>
+              <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Jobs</a></li>
+                <li><a href="#">For the Record</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h4>Communities</h4>
+              <ul>
+                <li><a href="#">For Artists</a></li>
+                <li><a href="#">Developers</a></li>
+                <li><a href="#">Advertising</a></li>
+                <li><a href="#">Investors</a></li>
+                <li><a href="#">Vendors</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h4>Useful Links</h4>
+              <ul>
+                <li><a href="#">Support</a></li>
+                <li><a href="#">Free Mobile App</a></li>
+                <li><a href="#">Popular by Country</a></li>
+                <li><a href="#">Import your music</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h4>Spotify Plans</h4>
+              <ul>
+                <li><a href="#">Premium Individual</a></li>
+                <li><a href="#">Premium Duo</a></li>
+                <li><a href="#">Premium Family</a></li>
+                <li><a href="#">Premium Student</a></li>
+                <li><a href="#">Spotify Free</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-socials">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+          </div>
+
+          <div class="footer-bottom">
+            <ul>
+              <li><a href="#">Legal</a></li>
+              <li><a href="#">Safety & Privacy Center</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Cookies</a></li>
+              <li><a href="#">About Ads</a></li>
+              <li><a href="#">Accessibility</a></li>
+            </ul>
+            <p>© 2025 MySpotify</p>
+          </div>
+        </div>
+      </div>
+      <div class="playbar flex">
+        <div class="playbarmain flex">
+          <div class="now-playing flex">
+            <img id="song-cover" />
+            <div class="song-info">
+              <span id="song-title">Select a song</span>
+              <span id="artist-title"></span>
+            </div>
+          </div>
+
+          <div class="middle-controls flex">
+            <div class="playbuttons flex">
+              <i id="shuffleBtn" class="fas fa-random"></i>
+              <i id="prevBtn" class="fas fa-step-backward"></i>
+              <i id="playPause" class="fas fa-play-circle"></i>
+              <i id="nextBtn" class="fas fa-step-forward"></i>
+              <i id="repeatBtn" class="fas fa-repeat"></i>
+            </div>
+
+            <div class="seekbar-container flex">
+              <span id="current-time">0:00</span>
+              <input type="range" id="seekbar" value="0" min="0" max="100" />
+              <span id="duration">0:00</span>
+            </div>
+          </div>
+
+          <div class="volume flex">
+            <i id="volumeBtn" class="fa-solid fa-volume-high"></i>
+            <input type="range" id="volumeSlider" value="1" min="0" max="1" step="0.01" />
+          </div>
+        </div>
+      </div>
+
+      <audio id="audio"></audio>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
